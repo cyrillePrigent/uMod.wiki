@@ -47,3 +47,5 @@ List of modules :
 [Name stealing protection](https://github.com/cyrillePrigent/uMod/wiki/Name-stealing-protection)
 
 [Playsound](https://github.com/cyrillePrigent/uMod/wiki/Playsound)
+
+[Self kills](https://github.com/cyrillePrigent/uMod/wiki/Self-kills)
