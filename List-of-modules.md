@@ -1,59 +1,59 @@
 List of modules :
 
-[Advanced adrenaline](https://github.com/cyrillePrigent/uMod/wiki/Advanced-adrenaline)
+* [Advanced adrenaline](https://github.com/cyrillePrigent/uMod/wiki/Advanced-adrenaline)
 
-[Advanced players](https://github.com/cyrillePrigent/uMod/wiki/Advanced-players)
+* [Advanced players](https://github.com/cyrillePrigent/uMod/wiki/Advanced-players)
 
-[Advanced private message](https://github.com/cyrillePrigent/uMod/wiki/Advanced-private-message)
+* [Advanced private message](https://github.com/cyrillePrigent/uMod/wiki/Advanced-private-message)
 
-[Advanced spawn](https://github.com/cyrillePrigent/uMod/wiki/Advanced-spawn)
+* [Advanced spawn](https://github.com/cyrillePrigent/uMod/wiki/Advanced-spawn)
 
-[Auto panzer disable](https://github.com/cyrillePrigent/uMod/wiki/Auto-Panzer-Disable)
+* [Auto panzer disable](https://github.com/cyrillePrigent/uMod/wiki/Auto-Panzer-Disable)
 
-[Birthday](https://github.com/cyrillePrigent/uMod/wiki/Birthday)
+* [Birthday](https://github.com/cyrillePrigent/uMod/wiki/Birthday)
 
-[Colorization](https://github.com/cyrillePrigent/uMod/wiki/Colorization)
+* [Colorization](https://github.com/cyrillePrigent/uMod/wiki/Colorization)
 
-[Crazy gravity](https://github.com/cyrillePrigent/uMod/wiki/Crazy-gravity)
+* [Crazy gravity](https://github.com/cyrillePrigent/uMod/wiki/Crazy-gravity)
 
-[Cursefilter](https://github.com/cyrillePrigent/uMod/wiki/Cursefilter)
+* [Cursefilter](https://github.com/cyrillePrigent/uMod/wiki/Cursefilter)
 
-[Dynamite timer](https://github.com/cyrillePrigent/uMod/wiki/Dynamite-timer)
+* [Dynamite timer](https://github.com/cyrillePrigent/uMod/wiki/Dynamite-timer)
 
-[Disable votes](https://github.com/cyrillePrigent/uMod/wiki/Disable-votes)
+* [Disable votes](https://github.com/cyrillePrigent/uMod/wiki/Disable-votes)
 
-[Death spree](https://github.com/cyrillePrigent/uMod/wiki/Death-spree)
+* [Death spree](https://github.com/cyrillePrigent/uMod/wiki/Death-spree)
 
-[End round shuffle](https://github.com/cyrillePrigent/uMod/wiki/End-round-shuffle)
+* [End round shuffle](https://github.com/cyrillePrigent/uMod/wiki/End-round-shuffle)
 
-[First blood](https://github.com/cyrillePrigent/uMod/wiki/First-blood)
+* [First blood](https://github.com/cyrillePrigent/uMod/wiki/First-blood)
 
-[Flak monkey](https://github.com/cyrillePrigent/uMod/wiki/Flak-monkey)
+* [Flak monkey](https://github.com/cyrillePrigent/uMod/wiki/Flak-monkey)
 
-[Killer HP display](https://github.com/cyrillePrigent/uMod/wiki/Killer-HP-display)
+* [Killer HP display](https://github.com/cyrillePrigent/uMod/wiki/Killer-HP-display)
 
-[Killing spree](https://github.com/cyrillePrigent/uMod/wiki/Killing-spree)
+* [Killing spree](https://github.com/cyrillePrigent/uMod/wiki/Killing-spree)
 
-[Last blood](https://github.com/cyrillePrigent/uMod/wiki/Last-blood)
+* [Last blood](https://github.com/cyrillePrigent/uMod/wiki/Last-blood)
 
-[Landmines limit](https://github.com/cyrillePrigent/uMod/wiki/Landmines-limit)
+* [Landmines limit](https://github.com/cyrillePrigent/uMod/wiki/Landmines-limit)
 
-[Log](https://github.com/cyrillePrigent/uMod/wiki/Log)
+* [Log](https://github.com/cyrillePrigent/uMod/wiki/Log)
 
-[Multi kills](https://github.com/cyrillePrigent/uMod/wiki/Multi-kills)
+* [Multi kills](https://github.com/cyrillePrigent/uMod/wiki/Multi-kills)
 
-[Mute](https://github.com/cyrillePrigent/uMod/wiki/Mute)
+* [Mute](https://github.com/cyrillePrigent/uMod/wiki/Mute)
 
-[Name stealing protection](https://github.com/cyrillePrigent/uMod/wiki/Name-stealing-protection)
+* [Name stealing protection](https://github.com/cyrillePrigent/uMod/wiki/Name-stealing-protection)
 
-[Playsound](https://github.com/cyrillePrigent/uMod/wiki/Playsound)
+* [Playsound](https://github.com/cyrillePrigent/uMod/wiki/Playsound)
 
-[Self kills](https://github.com/cyrillePrigent/uMod/wiki/Self-kills)
+* [Self kills](https://github.com/cyrillePrigent/uMod/wiki/Self-kills)
 
-[Spree record](https://github.com/cyrillePrigent/uMod/wiki/Spree-record)
+* [Spree record](https://github.com/cyrillePrigent/uMod/wiki/Spree-record)
 
-[Team kill restriction](https://github.com/cyrillePrigent/uMod/wiki/Team-kill-restriction)
+* [Team kill restriction](https://github.com/cyrillePrigent/uMod/wiki/Team-kill-restriction)
 
-[Revive spree](https://github.com/cyrillePrigent/uMod/wiki/Revive-spree)
+* [Revive spree](https://github.com/cyrillePrigent/uMod/wiki/Revive-spree)
 
-[Uneven team](https://github.com/cyrillePrigent/uMod/wiki/Uneven-team)
+* [Uneven team](https://github.com/cyrillePrigent/uMod/wiki/Uneven-team)
