@@ -39,3 +39,5 @@ List of modules :
 [Landmines limit](https://github.com/cyrillePrigent/uMod/wiki/Landmines-limit)
 
 [Log](https://github.com/cyrillePrigent/uMod/wiki/Log)
+
+[Multi kills](https://github.com/cyrillePrigent/uMod/wiki/Multi-kills)
