@@ -12,5 +12,7 @@ List of modules :
 
 [Birthday](https://github.com/cyrillePrigent/uMod/wiki/Birthday)
 
+[Colorization](https://github.com/cyrillePrigent/uMod/wiki/Colorization)
+
 ***
 
