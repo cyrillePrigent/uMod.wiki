@@ -41,3 +41,5 @@ List of modules :
 [Log](https://github.com/cyrillePrigent/uMod/wiki/Log)
 
 [Multi kills](https://github.com/cyrillePrigent/uMod/wiki/Multi-kills)
+
+[Mute](https://github.com/cyrillePrigent/uMod/wiki/Mute)
