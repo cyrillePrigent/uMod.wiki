@@ -11,11 +11,11 @@ Default value = 1
 
 ### Death spree amount
 
-``set u_ds_amount1 "10"
+``set u_ds_amount1 "10"``
 
-set u_ds_amount2 "15"
+``set u_ds_amount2 "15"``
 
-set u_ds_amount3 "20"``
+``set u_ds_amount3 "20"``
 
 
 ### print death spree messages and played sound to client if 1
@@ -44,11 +44,11 @@ Aliases:
 
  #deaths#  - number of deaths
 
-``set u_ds_message1 "^7#victim# ^7seems to be having a bad day! (^1#deaths#^7)"
+``set u_ds_message1 "^7#victim# ^7seems to be having a bad day! (^1#deaths#^7)"``
 
-set u_ds_message2 "^7#victim# ^7is on the way to getting ^3victim^7 of the day! (^1#deaths#^7)"
+``set u_ds_message2 "^7#victim# ^7is on the way to getting ^3victim^7 of the day! (^1#deaths#^7)"``
 
-set u_ds_message3 "^7#victim# ^7is getting his ass kicked! (^1#deaths#^7)"``
+``set u_ds_message3 "^7#victim# ^7is getting his ass kicked! (^1#deaths#^7)"``
 
 
 ### This cvar enables or disables death spree sounds
@@ -73,8 +73,8 @@ Default value = 0
 
 ### Sound location of death spree sound
 
-``set u_ds_sound1 "sound/misc/humiliation.wav"
+``set u_ds_sound1 "sound/misc/humiliation.wav"``
 
-set u_ds_sound2 "sound/misc/humiliation.wav"
+``set u_ds_sound2 "sound/misc/humiliation.wav"``
 
-set u_ds_sound3 "sound/misc/humiliation.wav"``
+``set u_ds_sound3 "sound/misc/humiliation.wav"``
