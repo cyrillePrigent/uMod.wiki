@@ -1,1 +1,1 @@
-List of modules
+[List of modules](https://github.com/cyrillePrigent/uMod/wiki/List-of-modules)
