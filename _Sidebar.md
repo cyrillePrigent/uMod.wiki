@@ -49,3 +49,5 @@ List of modules :
 [Playsound](https://github.com/cyrillePrigent/uMod/wiki/Playsound)
 
 [Self kills](https://github.com/cyrillePrigent/uMod/wiki/Self-kills)
+
+[Spree record](https://github.com/cyrillePrigent/uMod/wiki/Spree-record)
