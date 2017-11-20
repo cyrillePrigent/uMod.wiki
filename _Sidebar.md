@@ -26,5 +26,7 @@ List of modules :
 
 [End round shuffle](https://github.com/cyrillePrigent/uMod/wiki/End-round-shuffle)
 
+[First blood](https://github.com/cyrillePrigent/uMod/wiki/First-blood)
+
 ***
 
