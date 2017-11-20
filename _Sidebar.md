@@ -32,5 +32,5 @@ List of modules :
 
 [Killer HP display](https://github.com/cyrillePrigent/uMod/wiki/Killer-HP-display)
 
-***
+[Killing spree](https://github.com/cyrillePrigent/uMod/wiki/Killing-spree)
 
