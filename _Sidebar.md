@@ -28,5 +28,7 @@ List of modules :
 
 [First blood](https://github.com/cyrillePrigent/uMod/wiki/First-blood)
 
+[Flak monkey](https://github.com/cyrillePrigent/uMod/wiki/Flak-monkey)
+
 ***
 
