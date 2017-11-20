@@ -51,3 +51,5 @@ List of modules :
 [Self kills](https://github.com/cyrillePrigent/uMod/wiki/Self-kills)
 
 [Spree record](https://github.com/cyrillePrigent/uMod/wiki/Spree-record)
+
+[Team kill restriction](https://github.com/cyrillePrigent/uMod/wiki/Team-kill-restriction)
