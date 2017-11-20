@@ -37,3 +37,5 @@ List of modules :
 [Last blood](https://github.com/cyrillePrigent/uMod/wiki/Last-blood)
 
 [Landmines limit](https://github.com/cyrillePrigent/uMod/wiki/Landmines-limit)
+
+[Log](https://github.com/cyrillePrigent/uMod/wiki/Log)
