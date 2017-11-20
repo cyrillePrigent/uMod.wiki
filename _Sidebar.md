@@ -16,5 +16,7 @@ List of modules :
 
 [Crazy gravity](https://github.com/cyrillePrigent/uMod/wiki/Crazy-gravity)
 
+[Cursefilter](https://github.com/cyrillePrigent/uMod/wiki/Cursefilter)
+
 ***
 
