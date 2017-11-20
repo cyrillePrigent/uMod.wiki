@@ -1,0 +1,43 @@
+### Kickes excessive teamkillers.
+Everyone start with a tk index of 0 and will increase or decrease by a certain number of points depending on the type of weapon used.
+
+ Airstrike or Artillery                      = -0.65
+
+ Grenade, panzer, mg42, riflenade, or mortar = -0.75
+
+ Mines                                       = -0
+
+ All other weapons                           = -1
+
+ Non teamkills or Revives                    = +1
+
+Offenders will be warned prior to being kicked via private message.
+
+Valid values are 1 or 0
+
+Default value = 1
+
+``set u_teamkillrestriction "1"``
+
+
+### Upper most limit for teamkill restriction.
+
+Default value = 3 (recomended)
+
+``set u_tklimit_high "3"``
+
+
+### Lower most limit for teamkill restriction.
+
+Default value = -3 (recomended)
+
+``set u_tklimit_low "-3"``
+
+
+### Admin levels at or above specified.
+
+Value will be immune to the teamkill restriction.
+
+Default value = 3
+
+``set u_tk_protect "3"``
