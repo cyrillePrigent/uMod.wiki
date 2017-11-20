@@ -10,5 +10,7 @@ List of modules :
 
 [Auto panzer disable](https://github.com/cyrillePrigent/uMod/wiki/Auto-Panzer-Disable)
 
+[Birthday](https://github.com/cyrillePrigent/uMod/wiki/Birthday)
+
 ***
 
