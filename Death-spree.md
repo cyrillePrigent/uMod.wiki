@@ -18,9 +18,9 @@ Default value = 1
 ``set u_ds_amount3 "20"``
 
 
-### print death spree messages and played sound to client if 1
+### Print death spree messages and played sound to client if 1
 
-clients can set their default with 'setu u_dspree 1' (or 0)
+Clients can set their default with 'setu u_dspree 1' (or 0)
 
 Valid values are 1 or 0
 
