@@ -3,5 +3,9 @@ List of modules :
 [Advanced adrenaline](https://github.com/cyrillePrigent/uMod/wiki/Advanced-adrenaline)
 
 [Advanced players](https://github.com/cyrillePrigent/uMod/wiki/Advanced-players)
+
+[Advanced private message](https://github.com/cyrillePrigent/uMod/wiki/Advanced-private-message)
+
+
 ***
 
