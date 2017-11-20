@@ -20,5 +20,7 @@ List of modules :
 
 [Dynamite timer](https://github.com/cyrillePrigent/uMod/wiki/Dynamite-timer)
 
+[Disable votes](https://github.com/cyrillePrigent/uMod/wiki/Disable-votes)
+
 ***
 
