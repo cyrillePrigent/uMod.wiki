@@ -53,3 +53,5 @@ List of modules :
 [Spree record](https://github.com/cyrillePrigent/uMod/wiki/Spree-record)
 
 [Team kill restriction](https://github.com/cyrillePrigent/uMod/wiki/Team-kill-restriction)
+
+[Revive spree](https://github.com/cyrillePrigent/uMod/wiki/Revive-spree)
