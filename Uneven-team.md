@@ -1,4 +1,4 @@
-### Enabled uneven team module.
+### Enabled / disabled uneven team module.
 
 Valid values are 1 or 0
 
@@ -31,16 +31,14 @@ This is the third warning and gets displayed right after the escalation command 
 
 This is the last messages, that will be repeated every 30 seconds, if teams won't be even.
 
-Note: This warning will not be reached, if your escalation command
-
-       is a shuffle (like shuffle_teams or ref shuffleteamsxp_norestart).
+**Note**: This warning will not be reached, if your escalation command is a shuffle (like shuffle_teams or ref shuffleteamsxp_norestart).
 
 ``set u_ut_message4 "^1Teams still look pretty uneven... ^1Please ^1someone ^1even ^1teams!"``
 
 
 ### Uneven teams escalation command (after 60 seconds uneven teams)
 
-Note: This command is executed right before the 3 warning.
+**Note**: This command is executed right before the 3 warning.
 
 ``set u_ut_escalation_cmd ""``
 
