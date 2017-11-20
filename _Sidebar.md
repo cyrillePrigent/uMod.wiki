@@ -22,5 +22,7 @@ List of modules :
 
 [Disable votes](https://github.com/cyrillePrigent/uMod/wiki/Disable-votes)
 
+[Death spree](https://github.com/cyrillePrigent/uMod/wiki/Death-spree)
+
 ***
 
