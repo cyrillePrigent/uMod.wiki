@@ -30,5 +30,7 @@ List of modules :
 
 [Flak monkey](https://github.com/cyrillePrigent/uMod/wiki/Flak-monkey)
 
+[Killer HP display](https://github.com/cyrillePrigent/uMod/wiki/Killer-HP-display)
+
 ***
 
