@@ -6,6 +6,7 @@ List of modules :
 
 [Advanced private message](https://github.com/cyrillePrigent/uMod/wiki/Advanced-private-message)
 
+[Advanced spawn](https://github.com/cyrillePrigent/uMod/wiki/Advanced-spawn)
 
 ***
 
