@@ -43,3 +43,5 @@ List of modules :
 [Multi kills](https://github.com/cyrillePrigent/uMod/wiki/Multi-kills)
 
 [Mute](https://github.com/cyrillePrigent/uMod/wiki/Mute)
+
+[Name stealing protection](https://github.com/cyrillePrigent/uMod/wiki/Name-stealing-protection)
