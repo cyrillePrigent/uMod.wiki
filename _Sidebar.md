@@ -1,2 +1,3 @@
 List of modules
-[Advanced adrenaline](jjj)
+
+[Advanced adrenaline](https://github.com/cyrillePrigent/uMod/wiki/Advanced-adrenaline)
