@@ -45,3 +45,5 @@ List of modules :
 [Mute](https://github.com/cyrillePrigent/uMod/wiki/Mute)
 
 [Name stealing protection](https://github.com/cyrillePrigent/uMod/wiki/Name-stealing-protection)
+
+[Playsound](https://github.com/cyrillePrigent/uMod/wiki/Playsound)
