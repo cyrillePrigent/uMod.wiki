@@ -29,13 +29,6 @@ This is the third warning and gets displayed right after the escalation command 
 ``set u_ut_message3 "^1 Teams look pretty uneven... ^1Please ^1even ^1up ^1teams!"``
 
 
-### Uneven teams escalation command (after 60 seconds uneven teams)
-
-Note: This command is executed right before the 3 warning.
-
-``set u_ut_escalation_cmd ""``
-
-
 This is the last messages, that will be repeated every 30 seconds, if teams won't be even.
 
 Note: This warning will not be reached, if your escalation command
@@ -43,6 +36,13 @@ Note: This warning will not be reached, if your escalation command
        is a shuffle (like shuffle_teams or ref shuffleteamsxp_norestart).
 
 ``set u_ut_message4 "^1Teams still look pretty uneven... ^1Please ^1someone ^1even ^1teams!"``
+
+
+### Uneven teams escalation command (after 60 seconds uneven teams)
+
+Note: This command is executed right before the 3 warning.
+
+``set u_ut_escalation_cmd ""``
 
 
 ### Where to put the uneven team msgs, see comment below
