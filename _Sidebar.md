@@ -24,5 +24,7 @@ List of modules :
 
 [Death spree](https://github.com/cyrillePrigent/uMod/wiki/Death-spree)
 
+[End round shuffle](https://github.com/cyrillePrigent/uMod/wiki/End-round-shuffle)
+
 ***
 
