@@ -14,5 +14,7 @@ List of modules :
 
 [Colorization](https://github.com/cyrillePrigent/uMod/wiki/Colorization)
 
+[Crazy gravity](https://github.com/cyrillePrigent/uMod/wiki/Crazy-gravity)
+
 ***
 
