@@ -18,5 +18,7 @@ List of modules :
 
 [Cursefilter](https://github.com/cyrillePrigent/uMod/wiki/Cursefilter)
 
+[Dynamite timer](https://github.com/cyrillePrigent/uMod/wiki/Dynamite-timer)
+
 ***
 
