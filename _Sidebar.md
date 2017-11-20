@@ -55,3 +55,5 @@ List of modules :
 [Team kill restriction](https://github.com/cyrillePrigent/uMod/wiki/Team-kill-restriction)
 
 [Revive spree](https://github.com/cyrillePrigent/uMod/wiki/Revive-spree)
+
+[Uneven team](https://github.com/cyrillePrigent/uMod/wiki/Uneven-team)
