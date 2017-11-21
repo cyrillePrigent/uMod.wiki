@@ -8,9 +8,9 @@ If enabled, the crazy gravity is automatically disabled at map end.
 
 **!crazygravity [0-1]**
 
-0 => Disable crazy gravity
+0 => Disable crazy gravity.
 
-1 => Enable crazy gravity
+1 => Enable crazy gravity.
 
 # Configuration
 
