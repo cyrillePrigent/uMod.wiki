@@ -8,6 +8,8 @@
 
 List of modules :
 
+* [Admins](https://github.com/cyrillePrigent/uMod/wiki/Admins)
+
 * [Advanced adrenaline](https://github.com/cyrillePrigent/uMod/wiki/Advanced-adrenaline)
 
 * [Advanced players](https://github.com/cyrillePrigent/uMod/wiki/Advanced-players)
