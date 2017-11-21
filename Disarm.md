@@ -4,6 +4,10 @@ Removes all ammo from weaponbanks, players left with knife and syringe/pliers on
 
 # Additional command
 
+**!disarm**
 
+**!rearm**
+
+**!disarm_reset**
 
 # Configuration
