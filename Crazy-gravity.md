@@ -1,3 +1,12 @@
+# Description
+
+Enables random ``g_gravity`` changes with 30 second interval.
+
+If enabled, the crazy gravity is automatically disabled at map end.
+
+
+# Configuration
+
 ### Enable / disable crazy gravity module.
 
 Valid values | Default value
