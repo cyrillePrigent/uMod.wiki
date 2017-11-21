@@ -1,5 +1,7 @@
 # Description
 
+Vote disable was taken directly from ETAdmin mod and is slightly enhanced such that it will detect changes to the timelimit.
+
 # Configuration
 
 ### Disables votes after a specified length of time.
@@ -8,7 +10,7 @@ Valid values | Default value
 ------------ | -------------
 0 or 1 | 0
 
-``set u_disablevotes "0"``
+``set u_disable_votes "0"``
 
 
 ### Mode at witch the specified disable time will be selected.
@@ -22,13 +24,13 @@ Valid values | Default value
 ------------ | -------------
 1 - 3 | 2
 
-``set u_dvmode "2"``
+``set u_dv_mode "2"``
 
 
-### See u_dvmode above.
+### See u_dv_mode above.
 
 | Default value     
 | -------------
 | 90
 
-``set u_dvtime "90"``
+``set u_dv_time "90"``
