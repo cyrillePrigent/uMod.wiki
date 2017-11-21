@@ -46,6 +46,8 @@ List of modules :
 
 * [Flak monkey](https://github.com/cyrillePrigent/uMod/wiki/Flak-monkey)
 
+* [Game mode](https://github.com/cyrillePrigent/uMod/wiki/Game-mode)
+
 * [Killer HP display](https://github.com/cyrillePrigent/uMod/wiki/Killer-HP-display)
 
 * [Killing spree](https://github.com/cyrillePrigent/uMod/wiki/Killing-spree)
