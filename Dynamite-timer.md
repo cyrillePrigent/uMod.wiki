@@ -31,7 +31,9 @@ Valid values | Default value
 ``set u_dt_announce_plant "1"``
 
 
-### Print dynamite timer messages and played sound to client if 1 clients can set their default with 'setu u_dynatimer 1' (or 0)
+### Print dynamite timer messages and played sound to client if 1
+
+Clients can set their default with 'setu u_dynatimer 1' (or 0)
 
 Valid values | Default value     
 ------------ | -------------
