@@ -2,6 +2,10 @@
 
 ***
 
+[List of modules sound](https://github.com/cyrillePrigent/uMod/wiki/List-of-modules-sound)
+
+***
+
 List of modules :
 
 * [Advanced adrenaline](https://github.com/cyrillePrigent/uMod/wiki/Advanced-adrenaline)
