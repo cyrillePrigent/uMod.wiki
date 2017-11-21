@@ -1,4 +1,4 @@
-List of cvar modules alias
+[List of cvar modules alias](https://github.com/cyrillePrigent/uMod/wiki/List-of-cvar-modules-alias)
 
 List of modules :
 
