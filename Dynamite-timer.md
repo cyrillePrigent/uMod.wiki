@@ -1,8 +1,12 @@
+# Description
+
+# Configuration
+
 ### Enable / Disable dynamite timer module.
 
-Valid values are 1 or 0
-
-Default value = 0
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 0
 
 ``set u_dynamite_timer "0"``
 
@@ -11,25 +15,27 @@ Default value = 0
 
 Each value is separated by comma.
 
-Default value = 20,10,5,3,2,1,0
+| Default value     
+| -------------
+| 20,10,5,3,2,1,0
 
 ``set u_dt_time_list "20,10,5,3,2,1,0"``
 
 
 ### print "Dynamite planted at LOCATION"? This only affects this message, not the countdown messages.
 
-Valid values are 1 or 0
-
-Default value = 1
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
 ``set u_dt_announce_plant "1"``
 
 
 ### print dynamite timer messages and played sound to client if 1 clients can set their default with 'setu u_dynatimer 1' (or 0)
 
-Valid values are 1 or 0
-
-Default value = 0
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 0
 
 ``set u_dt_msg_default "0"``
 
