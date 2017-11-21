@@ -1,6 +1,7 @@
 # Description
 
 Mute or penalize a player if he use a bad word.
+
 List of bad words (separated words by space character) save to file with name: **badwords.list**
 
 # Configuration
