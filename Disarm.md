@@ -4,10 +4,14 @@ Removes all ammo from weaponbanks, players left with knife and syringe/pliers on
 
 # Additional command
 
-**!disarm**
+**!disarm [partname/id#]** : Disarm a player.
 
-**!rearm**
+* [partname/id#] => Partial name (3+ characters required) or slot number.
 
-**!disarm_reset**
+**!rearm [partname/id#]** : Rearm a player.
+
+* [partname/id#] => Partial name (3+ characters required) or slot number.
+
+**!disarm_reset** : Rearm all player disarmed.
 
 # Configuration
