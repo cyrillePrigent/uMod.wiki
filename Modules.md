@@ -32,11 +32,15 @@ List of modules :
 
 * [Cursefilter](https://github.com/cyrillePrigent/uMod/wiki/Cursefilter)
 
-* [Dynamite timer](https://github.com/cyrillePrigent/uMod/wiki/Dynamite-timer)
+* [Death spree](https://github.com/cyrillePrigent/uMod/wiki/Death-spree)
 
 * [Disable votes](https://github.com/cyrillePrigent/uMod/wiki/Disable-votes)
 
-* [Death spree](https://github.com/cyrillePrigent/uMod/wiki/Death-spree)
+* [Disarm](https://github.com/cyrillePrigent/uMod/wiki/Disarm)
+
+* [Display HP killer](https://github.com/cyrillePrigent/uMod/wiki/Display-HP-killer)
+
+* [Dynamite timer](https://github.com/cyrillePrigent/uMod/wiki/Dynamite-timer)
 
 * [End round shuffle](https://github.com/cyrillePrigent/uMod/wiki/End-round-shuffle)
 
