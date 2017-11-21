@@ -2,7 +2,7 @@
 
 Birthday announcements.
 
-# Additional commands
+# Additional command
 
 **!addbirthday [name] [birthday] [guid]** : 
 
