@@ -5,18 +5,18 @@ Sound is played near a player using Adrenaline and the user also has a counter d
 
 ### Enable / disable Advanced adrenaline module :
 
-Default value | Valid values
+Valid values | Default value
 ------------ | -------------
-1 | 0 or 1
+0 or 1 | 0
 
-``set u_advancedadrenaline "1"``
+``set u_advancedadrenaline "0"``
 
 
 ### Enables / disable the sound from the Advanced adrenaline feature :
 
-Default value | Valid values
+Valid values | Default value
 ------------ | -------------
-1 | 0 or 1
+0 or 1 | 1
 
 ``set u_adrensound "1"``
 
