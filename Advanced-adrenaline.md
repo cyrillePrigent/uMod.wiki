@@ -9,10 +9,10 @@ Valid values | Default value
 ------------ | -------------
 0 or 1 | 0
 
-``set u_advancedadrenaline "0"``
+``set u_advanced_adrenaline "0"``
 
 
-### Enables / disable the sound from the Advanced adrenaline feature :
+### Enable / disable the sound from the Advanced adrenaline feature :
 
 Valid values | Default value
 ------------ | -------------
