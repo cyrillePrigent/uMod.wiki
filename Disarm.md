@@ -15,3 +15,11 @@ Removes all ammo from weaponbanks, players left with knife and syringe/pliers on
 **!disarm_reset** : Rearm all player disarmed.
 
 # Configuration
+
+### Enable / disable disarm module.
+
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 0
+
+``set u_disarm "0"``
