@@ -1,19 +1,22 @@
+# Description
+
 Enable / disable panzer with a active player limit.
 
+# Configuration
 
-### Enable / Disable auto panzer disable module.
+### Enable / disable auto panzer disable module.
 
-Valid values are 1 or 0
+Valid values | Default value
+------------ | -------------
+0 or 1 | 0
 
-Default value = 0
-
-``set u_autopanzerdisable "0"``
+``set u_auto_panzer_disable "0"``
 
 
-### Minimum active players to Activate Panzers
+### Minimum active players to activate panzers.
 
-Valid values are 1 or 0
+Valid values | Default value
+------------ | -------------
+0 or 1 | 0
 
-Default value = 0
-
-``set u_panzerplayerlimit "2"``
+``set u_panzer_player_limit "2"``
