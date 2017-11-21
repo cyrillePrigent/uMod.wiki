@@ -8,8 +8,8 @@ Gives a freshly spawned player infinite spawn shield until they move or shoot.
 
 ### Enable / disable advanced spawn
 
-Valid values are 1 or 0
+Valid values | Default value
+------------ | -------------
+0 or 1 | 0
 
-Default value = 0
-
-``set u_advanced_spawn "1"``
+``set u_advanced_spawn "0"``
