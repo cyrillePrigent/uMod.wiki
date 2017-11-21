@@ -38,8 +38,6 @@ List of modules :
 
 * [Disarm](https://github.com/cyrillePrigent/uMod/wiki/Disarm)
 
-* [Display HP killer](https://github.com/cyrillePrigent/uMod/wiki/Display-HP-killer)
-
 * [Dynamite timer](https://github.com/cyrillePrigent/uMod/wiki/Dynamite-timer)
 
 * [End round shuffle](https://github.com/cyrillePrigent/uMod/wiki/End-round-shuffle)
