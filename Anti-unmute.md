@@ -1,6 +1,6 @@
 # Description
 
-Cannot call votes to unmute a muted player.
+When a player is muted he may not be unmuted via vote.
 
 # Configuration
 
