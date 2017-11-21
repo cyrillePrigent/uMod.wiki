@@ -12,9 +12,9 @@ Can now send Pm's to all admins at or above level 2.
 
 ### Enable / disable advanced private message
 
-Valid values are 1 or 0
-
-Default value = 1
+Valid values | Default value
+------------ | -------------
+0 or 1 | 1
 
 ``set u_advanced_pm "1"``
 
