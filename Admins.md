@@ -6,5 +6,5 @@ Administrator management.
 
 **!setlevel [partname/id#] [level]**
 
-[partname/id#] => Partial name ( character minimum) or client ID.
+[partname/id#] => Partial name (3+ characters required) or slot number.
 [level] => Administrator level to set.
