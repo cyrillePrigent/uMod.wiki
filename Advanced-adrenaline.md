@@ -18,9 +18,9 @@ Valid values | Default value
 ------------ | -------------
 0 or 1 | 1
 
-``set u_adrensound "1"``
+``set u_aa_enable_sound "1"``
 
 
 ### File location of sound from the Advanced adrenaline feature :
 
-``set u_adrensoundfile "sound/misc/regen.wav"``
+``set u_aa_sound "sound/misc/regen.wav"``
