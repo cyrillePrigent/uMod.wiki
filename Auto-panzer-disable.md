@@ -17,6 +17,6 @@ Valid values | Default value
 
 Valid values | Default value
 ------------ | -------------
-0 or 1 | 0
+Numeric value | 2
 
 ``set u_panzer_player_limit "2"``
