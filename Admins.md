@@ -18,6 +18,6 @@ Administrator management.
 
 2. You can add it directly in **shrubbot.cfg** file.
 
-e.g. : 
+exemple : 
 
 ``5 - 8AE9615E8C6191C83C85ECD25B34E5A4 - playername``
