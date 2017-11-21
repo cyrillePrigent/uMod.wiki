@@ -1,3 +1,5 @@
+# Description
+
 Birthday announcements.
 
 Additional commands :
@@ -12,8 +14,9 @@ Additional commands :
 
 * [name] => Player name
 
+# Configuration
 
-### Enable / Disable birthday module.
+### Enable / disable birthday module.
 
 Valid values are 1 or 0
 
