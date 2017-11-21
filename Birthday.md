@@ -18,8 +18,8 @@ Additional commands :
 
 ### Enable / disable birthday module.
 
-Valid values are 1 or 0
-
-Default value = 0
+Valid values | Default value
+------------ | -------------
+0 or 1 | 0
 
 ``set u_birthday "0"``
