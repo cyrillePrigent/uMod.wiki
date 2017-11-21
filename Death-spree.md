@@ -50,7 +50,7 @@ Alias | Description
 ``set u_ds_message3 "^7#victim# ^7is getting his ass kicked! (^1#deaths#^7)"``
 
 
-### This cvar enables or disables death spree sounds.
+### Enable / disable death spree sounds.
 
 Valid values | Default value     
 ------------ | -------------
