@@ -1,5 +1,7 @@
 # Description
 
+Display remaining time before dynamite explode.
+
 # Configuration
 
 ### Enable / disable dynamite timer module.
