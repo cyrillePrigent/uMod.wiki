@@ -1,7 +1,13 @@
-### Auto shuffles teams by xp at the end of each round.
+# Description
 
-Valid values are 1 or 0
+At the end of each round teams are shuffled automatically.
 
-Default value = 0
+# Configuration
 
-``set u_endroundshuffle "1"``
+### Enable / disable end round shuffle module.
+
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 0
+
+``set u_end_round_shuffle "1"``
