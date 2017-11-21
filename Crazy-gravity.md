@@ -4,6 +4,13 @@ Enables random ``g_gravity`` changes with 30 second interval.
 
 If enabled, the crazy gravity is automatically disabled at map end.
 
+# Additional command
+
+**!crazygravity [0-1]**
+
+0 => Disable crazy gravity
+
+1 => Enable crazy gravity
 
 # Configuration
 
