@@ -48,6 +48,8 @@ List of modules :
 
 * [Game mode](https://github.com/cyrillePrigent/uMod/wiki/Game-mode)
 
+* [Gib protector](https://github.com/cyrillePrigent/uMod/wiki/Gib-protector)
+
 * [Killer HP display](https://github.com/cyrillePrigent/uMod/wiki/Killer-HP-display)
 
 * [Killing spree](https://github.com/cyrillePrigent/uMod/wiki/Killing-spree)
