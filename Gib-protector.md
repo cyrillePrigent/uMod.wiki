@@ -19,3 +19,11 @@ Don't work with :
 * Mortar
 
 # Configuration
+
+### Enable / disable gib protector.
+
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
+
+``set u_gib_protector "1"``
