@@ -19,3 +19,10 @@
 
 # Configuration
 
+### Enable / disable game mode module.
+
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 0
+
+``set u_game_mode "0"``
