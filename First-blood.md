@@ -1,6 +1,6 @@
 # Description
 
-Display a message when the first player is killed.
+Notify to players when the first player is killed.
 
 # Configuration
 
