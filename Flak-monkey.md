@@ -7,20 +7,20 @@ Notify to players
 
 Includes sounds when disabled.
 
-Valid values are 1 or 0
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
-Default value = 1
-
-``set u_flakmonkey "1"``
+``set u_flak_monkey "1"``
 
 
 ### Print flak monkey messages and played sound to client if 1.
 
-Clients can set their default with 'setu u_dspree 1' (or 0).
+Clients can set their default with 'setu u_fmonkey 1' (or 0).
 
-Valid values are 1 or 0
-
-Default value = 1
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
 ``set u_fm_msg_default "1"``
 
@@ -34,18 +34,18 @@ See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations.
 
 ### Custom flak monkey message.
 
-Alias:
-
- #killer# - killer's name
+Alias | Description   
+------------- | -------------
+#killer# | killer's name
 
 ``set u_fm_message "^7#killer# ^1got a flakmonkey!"``
 
 
 ### Enable / disable flak monkey sound.
 
-Valid values are 1 or 0
-
-Default value = 1
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
 ``set u_fm_enable_sound "1"``
 
@@ -54,9 +54,9 @@ Default value = 1
 
 Requires Etpro 3.2.6 or higher!!!!!!!!!!!!!!!!!!!!
 
-Valid values are 1 or 0
-
-Default value = 0
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 0
 
 ``set u_fm_noise_reduction "0"``
 
