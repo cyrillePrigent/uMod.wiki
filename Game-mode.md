@@ -2,19 +2,20 @@
 
 # Additional command
 
-!panzerwar
+**!panzerwar [0-1]** : Enable / disable panzer war.
 
-!frenzy
+**!frenzy [0-1]** : Enable / disable frenzy war.
 
-!grenadewar
+**!grenadewar [0-1]** : Enable / disable grenade war.
 
-!sniperwar
+**!sniperwar [0-1]** : Enable / disable sniper war.
 
-!stenwar
+**!stenwar [0-1]** : Enable / disable sten war.
 
-!lugerwar
+**!lugerwar [0-1]** : Enable / disable luger war.
 
-!knifewar
+**!knifewar [0-1]** : Enable / disable knife war.
 
 
 # Configuration
+
