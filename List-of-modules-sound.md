@@ -10,7 +10,7 @@ sound/misc/humiliation.wav :
 
 * Death spree
 ***
-sound/misc/firstblood.wav
+sound/misc/firstblood.wav : 
 
 * First blood
 
