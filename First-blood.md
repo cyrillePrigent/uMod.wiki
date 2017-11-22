@@ -33,9 +33,9 @@ See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations.
 
 ### Custom first blood message.
 
-Alias:
-
- #killer# - killer's name
+| Alias   
+| -------------
+| killer's name
 
 ``set u_fb_message "^7#killer# ^1drew ^1first ^1BLOOD ^1!^7"``
 
