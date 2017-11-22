@@ -1,6 +1,6 @@
 # Description
 
-Kick excessive teammate gib.
+If a player gib 3 teammate, the server kick him.
 
 Don't work with : 
 * Panzerfaust
