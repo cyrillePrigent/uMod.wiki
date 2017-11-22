@@ -1,5 +1,7 @@
 # Description
 
+Notify player when a player have amount of kills.
+
 # Configuration
 
 ### Enable / disable killing sprees.
@@ -10,7 +12,7 @@ Valid values | Default value
 ------------ | -------------
 0 or 1 | 1
 
-``set u_sprees "1"``
+``set u_killing_spree "1"``
 
 
 ### Killing spree amount.
