@@ -54,6 +54,8 @@ List of modules :
 
 * [Killing spree](https://github.com/cyrillePrigent/uMod/wiki/Killing-spree)
 
+* [Know guid](https://github.com/cyrillePrigent/uMod/wiki/Know-guid)
+
 * [Last blood](https://github.com/cyrillePrigent/uMod/wiki/Last-blood)
 
 * [Landmines limit](https://github.com/cyrillePrigent/uMod/wiki/Landmines-limit)
