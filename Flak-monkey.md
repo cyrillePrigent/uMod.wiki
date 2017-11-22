@@ -1,5 +1,11 @@
 # Description
-Notify to players
+Notify to players when a player kill 3 enemies with : 
+
+* Panzerfaust
+
+* GPG40 ???
+
+* M7 ???
 
 # Configuration
 
