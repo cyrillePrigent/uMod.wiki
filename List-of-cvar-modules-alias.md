@@ -3,3 +3,4 @@ Alias | Module name
 aa | Advanced adrenaline
 dv | Disable votes
 fb | First blood
+fm | Flak monkey
