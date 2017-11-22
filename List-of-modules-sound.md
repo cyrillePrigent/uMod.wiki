@@ -17,7 +17,29 @@ sound/misc/firstblood.wav :
 sound/misc/flakmonkey.wav : 
 
 * Flak monkey
+***
+sound/misc/killingspree.wav
 
+* Killing spree
+***
+sound/misc/rampage.wav
 
+* Killing spree
+***
+sound/misc/dominating.wav
 
+* Killing spree
+***
+sound/misc/unstoppable.wav
+
+* Killing spree
+***
+sound/misc/godlike.wav
+
+* Killing spree
+***
+sound/misc/wickedsick.wav
+
+* Killing spree
+***
 
