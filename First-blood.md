@@ -63,4 +63,4 @@ Valid values | Default value
 
 ### Sound location of first blood sound.
 
-set u_fb_sound "sound/misc/firstblood.wav"
+``set u_fb_sound "sound/misc/firstblood.wav"``
