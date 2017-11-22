@@ -1,19 +1,19 @@
 # Description
 
-# Description
+# Configuration
 
-### This cvar enables or disables killing sprees
+### Enable / disable killing sprees.
 
 Includes sounds when disabled.
 
-Valid values are 1 or 0
-
-Default value = 1
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
 ``set u_sprees "1"``
 
 
-### Killing spree amount
+### Killing spree amount.
 
 ``set u_ks_amount1 "5"``
 
@@ -28,25 +28,25 @@ Default value = 1
 ``set u_ks_amount6 "30"``
 
 
-### Print killing spree messages and played sound to client if 1
+### Print killing spree messages and played sound to client if 1.
 
-Clients can set their default with 'setu u_dspree 1' (or 0)
+Clients can set their default with 'setu u_kspree 1' (or 0).
 
-Valid values are 1 or 0
-
-Default value = 1
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
 ``set u_ks_msg_default "1"``
 
 
-### Where to put the killing spree msgs, see comment below
+### Where to put the killing spree msgs, see comment below.
 
-See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations
+See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations.
 
 ``set u_ks_msg_position "b 8"``
 
 
-### Custom Killing spree messages
+### Custom killing spree messages.
 
 Aliases:
 
@@ -67,7 +67,7 @@ Aliases:
 ``set u_ks_message6 "^7#killer# ^1is wicked sick! ^2(^1#kills#^2)"``
 
 
-### Killing spree ending messages
+### Killing spree ending messages.
 
 Aliases:
 
@@ -77,45 +77,45 @@ Aliases:
 
  #victim#  - victim's name
 
-Death by player
+Death by player.
 
 ``set u_ks_end_message1 "^7#killer# ^1ended ^7#victim#^1's Killingspree! ^2(^7#kills#^2)"``
 
-Death by selfkill
+Death by self kill.
 
 ``set u_ks_end_message2 "^7#killer# ^1ended ^1his own Killingspree by killing himself! ^2(^7#kills#^2)"``
 
-Death by world
+Death by world.
 
 ``set u_ks_end_message3 "^7The world ^1ended ^7#victim#^1's Killingspree! ^2(^7#kills#^2)"``
 
-// Teamkill
+// Teamkill.
 ``set u_end_message4 "^7#killer# ^1ended ^1his own Killingspree! ^2(^7#kills#^2)"``
 
 ``//set u_ks_end_message4 "^7#killer# ^1mate ended ^7#victim#^1's Killingspree! ^2(^7#kills#^2)"``
 
 
-### This cvar enables or disables killing spree sounds
+### Enable / disable killing spree sounds.
 
-Valid values are 1 or 0
-
-Default value = 1
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
 ``set u_ks_enable_sound "1"``
 
 
-### Plays killing spree sounds to the killer/victim only
+### Plays killing spree sounds to the killer/victim only.
 
 Requires Etpro 3.2.6 or higher!!!!!!!!!!!!!!!!!!!!
 
-Valid values are 1 or 0
-
-Default value = 0
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 0
 
 ``set u_ks_noise_reduction "0"``
 
 
-### Sound location of killing spree sound
+### Sound location of killing spree sound.
 
 ``set u_ks_sound1 "sound/misc/killingspree.wav"``
 
