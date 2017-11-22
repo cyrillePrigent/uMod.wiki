@@ -1,5 +1,17 @@
 # Description
 
+Enable a list of game mode.
+* Panzerwar : Panzerfaust is the only weapon available.
+* Knifewar : Knife is the only weapon available.
+* Frenzy : 
+* Grenadewar : 
+* Sniperwar : 
+* Stenwar : 
+* Lugerwar : 
+
+
+
+
 # Additional command
 
 **!panzerwar [0-1]** : Enable / disable panzer war.
