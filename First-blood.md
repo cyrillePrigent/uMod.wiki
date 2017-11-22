@@ -1,5 +1,7 @@
 # Description
 
+Display a message when the first player is killed.
+
 # Configuration
 
 ### Enables / disable first blood module.
@@ -10,7 +12,7 @@ Valid values | Default value
 ------------ | -------------
 0 or 1 | 1
 
-``set u_firstblood "1"``
+``set u_first_blood "1"``
 
 
 ### Print first blood messages and played sound to client if 1.
