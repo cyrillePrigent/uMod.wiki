@@ -48,11 +48,10 @@ See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations.
 
 ### Custom killing spree messages.
 
-Aliases:
-
- #killer#  - killer's name
-
- #kills#  - number of kills
+Alias | Description   
+------------ | -------------
+#killer# | killer's name
+#kills# | number of kills
 
 ``set u_ks_message1 "^7#killer# ^1is on a killingspree! ^2(^1#kills#^2)"``
 
@@ -69,13 +68,11 @@ Aliases:
 
 ### Killing spree ending messages.
 
-Aliases:
-
- #killer#  - killer's name
-
- #kills#  - number of kills
-
- #victim#  - victim's name
+Alias | Description   
+------------ | -------------
+#killer# | killer's name
+#kills# | number of kills
+#victim# | victim's name
 
 Death by player.
 
