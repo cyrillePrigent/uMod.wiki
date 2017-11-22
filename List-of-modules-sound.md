@@ -13,7 +13,10 @@ sound/misc/humiliation.wav :
 sound/misc/firstblood.wav : 
 
 * First blood
+***
+sound/misc/flakmonkey.wav : 
 
+* Flak monkey
 
 
 
