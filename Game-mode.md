@@ -3,14 +3,13 @@
 Enable a list of game mode.
 * Panzerwar : Panzerfaust is the only weapon available.
 * Knifewar : Knife is the only weapon available.
-* Frenzy : 
+* Frenzy : All weapons are available.
 * Grenadewar : Nade & riffle nade are the only weapon available.
-* Sniperwar : 
+* Sniperwar : M1 Garand, K43 & FG42 are the only weapon available.
 * Stenwar : Sten is the only weapon available.
 * Lugerwar : Luger & Colt are the only weapon available.
 
-
-
+For all available weapons, ammo are illimited.
 
 # Additional command
 
