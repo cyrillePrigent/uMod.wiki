@@ -6,3 +6,4 @@ fb | First blood
 fm | Flak monkey
 ks | Killing spree
 kg | Know guids
+lb | Last blood
