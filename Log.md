@@ -10,4 +10,4 @@ Valid values | Default value
 ------------ | -------------
 0 or 1 | 0
 
-``set u_logchat "0"``
+``set u_log_chat "0"``
