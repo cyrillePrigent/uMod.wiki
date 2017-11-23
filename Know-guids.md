@@ -19,9 +19,9 @@ Valid values | Default value
 
 | Default value     
 | -------------
-| 3
+| 1
 
-``set u_kg_wait_time "3"``
+``set u_kg_wait_time "1"``
 
 ### Switch the wait-time off to collect guids only if set to 1.
 
