@@ -3,16 +3,12 @@
 Awards for building up chains of kills in quick succession (time in between kills customizable).
 
 * 2 kills : Doublekill
-* 2 kills : Doublekill
-* 2 kills : Doublekill
-set u_mk_message1 "^7!!!^1DOUBLEKILL!^7 > #killer#^7 < ^1DOUBLEKILL^7!!!"
-set u_mk_message2 "^7!!!^1MULTIKILL!^7 > #killer#^7 < ^1MULTIKILL^7!!!"
-set u_mk_message3 "^7!!!^1MEGAKILL!^7 > #killer#^7 < ^1MEGAKILL^7!!!"
-set u_mk_message4 "^7!!!^1ULTRAKILL!^7 > #killer#^7 < ^1ULTRAKILL^7!!!"
-set u_mk_message5 "^7!!!^1MONSTERKILL!^7 > #killer#^7 < ^1MONSTERKILL^7!!!"
-set u_mk_message6 "^7!!!^1LUDICOUSKILL!^7 > #killer#^7 < ^1LUDICROUSKILL^7!!!"
-set u_mk_message7 "^7!!!^1HOLYSHIT!^7 > #killer#^7 < ^1HOLYSHIT^7!!!"
-
+* 3 kills : Multikill
+* 4 kills : Megakill
+* 5 kills : Ultrakill
+* 6 kills : Monsterkill
+* 7 kills : Ludicouskill
+* 8 kills : Holyshit
 
 # Configuration
 
