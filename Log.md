@@ -1,9 +1,13 @@
-### Logs most* chat messages into "chat_log.log"
+# Description
 
- *Currently excludes private messages
+Logs most* chat messages into "chat_log.log".
 
-Valid values are 1 or 0
+# Configuration
 
-Default value = 1
+### Enable / disable log chat module.
 
-``set u_logchat "1"``
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 0
+
+``set u_logchat "0"``
