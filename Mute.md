@@ -1,10 +1,20 @@
 # Description
 
+Mute management.
+
 # additional command
 
 **!mute [partname/id#]**
+
+* [partname/id#] => Partial name (3+ characters required) or slot number.
+
 **!pmute [partname/id#]**
+
+* [partname/id#] => Partial name (3+ characters required) or slot number.
+
 **!unmute [partname/id#]**
+
+* [partname/id#] => Partial name (3+ characters required) or slot number.
 
 # Configuration
 
