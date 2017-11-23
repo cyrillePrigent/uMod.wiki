@@ -1,7 +1,16 @@
-### Enable/Disable name stealing protection module.
+# Description
 
-Valid values are 1 or 0
+Detects name stealing / faking, if activated.
+Also detects the bug with the space in front of the name with pb does not detect atm.
 
-Default value = 1
+**RECOMMENDATION** : Activate this feature for more security of the admin functions!
+
+# Configuration
+
+### Enable / disable name stealing protection module.
+
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
 ``set u_name_stealing_protection "1"``
