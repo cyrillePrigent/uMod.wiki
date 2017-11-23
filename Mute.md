@@ -1,7 +1,11 @@
-### Enable/Disable mute module and curse filter.
+# Description
 
-Valid values are 1 or 0
+# Configuration
 
-Default value = 1
+### Enable / disable mute module.
+
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
 ``set u_mute_module "1"``
