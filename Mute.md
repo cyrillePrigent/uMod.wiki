@@ -1,5 +1,11 @@
 # Description
 
+# additional command
+
+**!mute [partname/id#]**
+**!pmute [partname/id#]**
+**!unmute [partname/id#]**
+
 # Configuration
 
 ### Enable / disable mute module.
