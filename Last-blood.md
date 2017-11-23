@@ -13,7 +13,7 @@ Valid values | Default value
 ``set u_last_blood "1"``
 
 
-### Custom last blood message
+### Custom last blood message.
 
 Alias | Description   
 ------------ | -------------
