@@ -62,7 +62,7 @@ List of modules :
 
 * [Log](https://github.com/cyrillePrigent/uMod/wiki/Log)
 
-* [Multi kill](https://github.com/cyrillePrigent/uMod/wiki/Multi-kill)
+* [Multikill](https://github.com/cyrillePrigent/uMod/wiki/Multikill)
 
 * [Mute](https://github.com/cyrillePrigent/uMod/wiki/Mute)
 
