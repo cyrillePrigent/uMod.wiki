@@ -1,42 +1,50 @@
-### This cvar enables or disables multikills
+# Description
+
+# Configuration
+
+### Enables / disable multi kill.
 
 Includes sounds when disabled.
 
-Valid values are 1 or 0
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
-Default value = 1
-
-``set u_multikills "1"``
+``set u_multikill "1"``
 
 
-### Print multikill messages and played sound to client if 1
+### Print multi kill messages and played sound to client if 1.
 
-Clients can set their default with 'setu u_mkill 1' (or 0)
+Clients can set their default with 'setu u_mkill 1' (or 0).
 
-Valid values are 1 or 0
-
-Default value = 1
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
 ``set u_mk_msg_default "1"``
 
 
-### Where to put the multikill msgs, see comment below
+### Where to put the multi kill msgs, see comment below.
 
-See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations
+See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations.
 
 ``set u_mk_msg_position "b 8"``
 
 
-### Time in seconds between multikills
+### Time in seconds between multi kill.
+
+| Default value     
+| -------------
+| 6.5
 
 ``set u_mk_time "6.5"``
 
 
-### Custom Multikill messages
+### Custom multi kill messages.
 
-Aliases:
-
- #killer# - killer's name
+Alias | Description
+------------ | -------------
+#killer# | killer's name
 
 ``set u_mk_message1 "^7!!!^1DOUBLEKILL!^7 > #killer#^7 < ^1DOUBLEKILL^7!!!"``
 
@@ -53,27 +61,27 @@ Aliases:
 ``set u_mk_message7 "^7!!!^1HOLYSHIT!^7 > #killer#^7 < ^1HOLYSHIT^7!!!"``
 
 
-### This cvar enables or disables multikill sounds
+### Enable / disable multi kill sounds.
 
-Valid values are 1 or 0
-
-Default value = 1
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
 ``set u_mk_enable_sound "1"``
 
 
-### Plays multikill sounds to the killer/victim only
+### Plays multi kill sounds to the killer/victim only.
 
 Requires Etpro 3.2.6 or higher!!!!!!!!!!!!!!!!!!!!
 
-Valid values are 1 or 0
-
-Default value = 0
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 0
 
 ``set u_mk_noise_reduction "0"``
 
 
-### Sound location of multi kill sound
+### Sound location of multi kill sound.
 
 ``set u_mk_sound1 "sound/misc/doublekill.wav"``
 
