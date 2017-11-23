@@ -42,4 +42,31 @@ sound/misc/wickedsick.wav
 
 * Killing spree
 ***
+sound/misc/doublekill.wav
 
+* Multi kill
+***
+sound/misc/multikill.wav
+
+* Multi kill
+***
+sound/misc/megakill.wav
+
+* Multi kill
+***
+sound/misc/ultrakill.wav
+
+* Multi kill
+***
+sound/misc/monsterkill.wav
+
+* Multi kill
+***
+sound/misc/ludicrouskill.wav
+
+* Multi kill
+***
+sound/misc/holyshit.wav
+
+* Multi kill
+***
