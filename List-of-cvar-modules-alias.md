@@ -7,3 +7,4 @@ fm | Flak monkey
 ks | Killing spree
 kg | Know guids
 lb | Last blood
+mk | Multi kill
