@@ -1,10 +1,16 @@
-### Displays a global message in chat displaying who got the last kill of the match.
+# Description
+
+Displays a global message in chat displaying who got the last kill of the match.
+
+# Configuration
+
+### Enable / disable last blood module.
 
 Valid values | Default value     
 ------------ | -------------
 0 or 1 | 1
 
-``set u_lastblood "1"``
+``set u_last_blood "1"``
 
 
 ### Custom last blood message
