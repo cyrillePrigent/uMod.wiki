@@ -43,7 +43,7 @@ Value | Description
 
 ### Warn from X percent (0 - 1.0): after how many self kills, shall a warning be displayed?
 
-e.g.
+exemple :
 
 example1: u_selfkill_limit =  5, u_selfkill_warn_percentage = 0.66 => warnings after 4th selfkill
 
