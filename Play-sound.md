@@ -4,8 +4,8 @@
 
 ### Enabled playsound module
 
-Valid values are 1 or 0
-
-Default value = 1
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
 ``set u_playsound "1"``
