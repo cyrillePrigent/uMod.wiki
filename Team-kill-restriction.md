@@ -17,9 +17,9 @@ Everyone start with a tk index of 0 and will increase or decrease by a certain n
 
 Offenders will be warned prior to being kicked via private message.
 
-Valid values are 1 or 0
-
-Default value = 1
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 1
 
 ``set u_teamkillrestriction "1"``
 
