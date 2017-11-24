@@ -4,35 +4,39 @@
 
 ### Mode at witch the specified self kills restriction will be selected.
 
-**0** = None restriction
+Value | Description
+----- | -----------
+0 | None restriction
+1 | Self kills are disabled
+2 | Self kills in fight restriction
+3 | Self kills limit restriction
 
-**1** = Self kills are disabled
-
-**2** = Self kills in fight restriction
-
-**3** = Self kills limit restriction
-
-Valid values are 0 - 3
-
-Default value = 0
+Valid values | Default value     
+------------ | -------------
+0 - 3 | 0
 
 ``set u_selfkill_mode "0"``
 
 
 ### How many selfkills are allowed:
 
-**0**   = disabled.
+Value | Description
+----- | -----------
+0 | disabled.
+> 0 | amount of selfkills / map
 
-**> 0** = amount of selfkills / map
-
-Default value = 3
+| Default value     
+| -------------
+| 3
 
 ``set u_selfkill_limit "3"``
 
 
 ### How long do you have to wait (in seconds) before killing yourself if you are dead:
 
-Default value = 3
+| Default value     
+| -------------
+| 3
 
 ``set u_selfkill_hit_wait "3"``
 
@@ -45,22 +49,22 @@ example1: u_selfkill_limit =  5, u_selfkill_warn_percentage = 0.66 => warnings a
 
 example2: u_selfkill_limit = 10, u_selfkill_warn_percentage = 0.50 => warnings after 5th selfkill
 
-Default value = 0.33
+| Default value     
+| -------------
+| 0.33
 
 ``set u_selfkill_warn_percentage "0.33"``
 
 
 ### Mode at witch the specified self kills punishment will be selected.
 
-**0** = Warning
-
-**1** = Put spectator
-
-**2** = Inflicts penalties in ammo and health
-
-**3** = Kick
-
-**4** = Wait 3 seconds before execute self kill (Work only with self kills in fight restriction)
+Value | Description
+----- | -----------
+0 | Warning
+1 | Put spectator
+2 | Inflicts penalties in ammo and health
+3 | Kick
+4 | Wait 3 seconds before execute self kill (Work only with self kills in fight restriction)
 
 Valid values are 0 - 4
 
