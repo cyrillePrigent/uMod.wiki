@@ -15,7 +15,7 @@ Offenders will be warned prior to being kicked via message.
 
 # Configuration
 
-### Enable / disable team kill restriction.
+### Enable / disable teamkill restriction.
 
 Valid values | Default value     
 ------------ | -------------
