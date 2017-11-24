@@ -76,7 +76,7 @@ List of modules :
 
 * [Revive spree](https://github.com/cyrillePrigent/uMod/wiki/Revive-spree)
 
-* [Self kills](https://github.com/cyrillePrigent/uMod/wiki/Self-kills)
+* [Self kill](https://github.com/cyrillePrigent/uMod/wiki/Self-kill)
 
 * [Spree record](https://github.com/cyrillePrigent/uMod/wiki/Spree-record)
 
