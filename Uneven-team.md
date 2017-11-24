@@ -1,5 +1,7 @@
 # Description
 
+Display a message if uneven teams are detected. After 3 messages, a command (if defined) is executed or display a 4th message.
+
 # Configuration
 
 ### Enabled / disabled uneven team module.
