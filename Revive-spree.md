@@ -2,7 +2,7 @@
 
 # Configuration
 
-### Enabled revive spree module
+### Enable / disable revive spree module
 
 Valid values | Default value     
 ------------ | -------------
