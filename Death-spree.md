@@ -12,7 +12,7 @@ Valid values | Default value
 ------------ | -------------
 0 or 1 | 1
 
-``set u_deathsprees "1"``
+``set u_death_spree "1"``
 
 
 ### Death spree amount.
