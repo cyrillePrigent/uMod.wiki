@@ -4,10 +4,22 @@ Player dies whenever they kill someone.
 
 # Additional command
 
-!own
+**!own [partname/id#]** : Own a player.
 
-!own_stop
+* [partname/id#] => Partial name (3+ characters required) or slot number.
 
-!own_reset
+**!own_stop [partname/id#]** : Remove player ownage.
+
+* [partname/id#] => Partial name (3+ characters required) or slot number.
+
+**!own_reset** : Reset all players ownage.
 
 # Configuration
+
+### Enable / disable own module.
+
+Valid values | Default value     
+------------ | -------------
+0 or 1 | 0
+
+``set u_own "0"``
