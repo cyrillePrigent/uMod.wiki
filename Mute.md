@@ -4,15 +4,15 @@ Mute management.
 
 # additional command
 
-**!mute [partname/id#]**
+**!mute [partname/id#]** : Mute a player. 
 
 * [partname/id#] => Partial name (3+ characters required) or slot number.
 
-**!pmute [partname/id#]**
+**!pmute [partname/id#]** : Mute permanently a player.
 
 * [partname/id#] => Partial name (3+ characters required) or slot number.
 
-**!unmute [partname/id#]**
+**!unmute [partname/id#]** : Remove mute of player.
 
 * [partname/id#] => Partial name (3+ characters required) or slot number.
 
