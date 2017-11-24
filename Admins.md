@@ -4,7 +4,7 @@ Administrator management.
 
 # Additional command
 
-**!setlevel [partname/id#] [level]**
+**!setlevel [partname/id#] [level]** : Set a admin level to player.
 
 * [partname/id#] => Partial name (3+ characters required) or slot number.
 
