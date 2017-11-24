@@ -1,3 +1,9 @@
+# Description
+
+Notify player when a player have amount of deaths.
+
+# Configuration
+
 ### Enable / disable death spree module.
 
 Includes sounds when disabled.
