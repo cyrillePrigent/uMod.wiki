@@ -1,3 +1,7 @@
+# Description
+
+# Configuration
+
 ### Enabled / disabled uneven team module.
 
 Valid values are 1 or 0
