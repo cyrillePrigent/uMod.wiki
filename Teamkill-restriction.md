@@ -30,7 +30,7 @@ Valid values | Default value
 | -------------
 | 3 (recomended)
 
-``set u_tklimit_high "3"``
+``set u_tk_limit_high "3"``
 
 
 ### Lower most limit for teamkill restriction.
@@ -39,7 +39,7 @@ Valid values | Default value
 | -------------
 | -3 (recomended)
 
-``set u_tklimit_low "-3"``
+``set u_tk_limit_low "-3"``
 
 
 ### Admin levels at or above specified.
