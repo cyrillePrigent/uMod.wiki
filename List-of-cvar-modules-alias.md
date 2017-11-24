@@ -9,3 +9,4 @@ kg | Know guids
 lb | Last blood
 mk | Multi kill
 tk | Teamkill restriction
+ut | Uneven team
