@@ -68,14 +68,18 @@ List of modules :
 
 * [Name stealing protection](https://github.com/cyrillePrigent/uMod/wiki/Name-stealing-protection)
 
+* [Own](https://github.com/cyrillePrigent/uMod/wiki/Own)
+
 * [Playsound](https://github.com/cyrillePrigent/uMod/wiki/Playsound)
+
+* [Private message admin](https://github.com/cyrillePrigent/uMod/wiki/Private-message-admin)
+
+* [Revive spree](https://github.com/cyrillePrigent/uMod/wiki/Revive-spree)
 
 * [Self kills](https://github.com/cyrillePrigent/uMod/wiki/Self-kills)
 
 * [Spree record](https://github.com/cyrillePrigent/uMod/wiki/Spree-record)
 
 * [Team kill restriction](https://github.com/cyrillePrigent/uMod/wiki/Team-kill-restriction)
-
-* [Revive spree](https://github.com/cyrillePrigent/uMod/wiki/Revive-spree)
 
 * [Uneven team](https://github.com/cyrillePrigent/uMod/wiki/Uneven-team)
