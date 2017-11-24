@@ -66,9 +66,9 @@ Value | Description
 3 | Kick
 4 | Wait 3 seconds before execute self kill (Work only with self kills in fight restriction)
 
-Valid values are 0 - 4
-
-Default value = 0
+Valid values | Default value     
+------------ | -------------
+0 - 4 | 0
 
 ``set u_selfkill_punishment "0"``
 
