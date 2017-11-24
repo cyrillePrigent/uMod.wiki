@@ -11,7 +11,7 @@ Action | Point
  All other weapons | -1
  Non teamkills or Revives | +1
 
-Offenders will be warned prior to being kicked via private message.
+Offenders will be warned prior to being kicked via message.
 
 # Configuration
 
@@ -21,7 +21,7 @@ Valid values | Default value
 ------------ | -------------
 0 or 1 | 1
 
-``set u_teamkillrestriction "1"``
+``set u_teamkill_restriction "1"``
 
 
 ### Upper most limit for teamkill restriction.
