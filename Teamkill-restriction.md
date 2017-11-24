@@ -26,14 +26,18 @@ Valid values | Default value
 
 ### Upper most limit for teamkill restriction.
 
-Default value = 3 (recomended)
+| Default value
+| -------------
+| 3 (recomended)
 
 ``set u_tklimit_high "3"``
 
 
 ### Lower most limit for teamkill restriction.
 
-Default value = -3 (recomended)
+| Default value     
+| -------------
+| -3 (recomended)
 
 ``set u_tklimit_low "-3"``
 
@@ -42,6 +46,8 @@ Default value = -3 (recomended)
 
 Value will be immune to the teamkill restriction.
 
-Default value = 3
+| Default value     
+| -------------
+| 3
 
 ``set u_tk_protect "3"``
