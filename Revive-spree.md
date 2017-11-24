@@ -1,3 +1,7 @@
+# Description
+
+# Configuration
+
 // Enabled revive spree module
 // Valid values are 1 or 0
 // Default value = 1
