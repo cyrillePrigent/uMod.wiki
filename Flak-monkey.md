@@ -1,11 +1,7 @@
 # Description
-Notify to players when a player kill 3 enemies with : 
+Notify to players when you get 3 kills with either panzerfaust or a rifle nade.
 
-* Panzerfaust
-
-* GPG40 ???
-
-* M7 ???
+Flak monkey is reset if you get any other type of kill / teamkill / or if you die.
 
 # Configuration
 
