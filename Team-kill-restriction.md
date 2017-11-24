@@ -1,3 +1,7 @@
+# Description
+
+# Configuration
+
 ### Kickes excessive teamkillers.
 Everyone start with a tk index of 0 and will increase or decrease by a certain number of points depending on the type of weapon used.
 
