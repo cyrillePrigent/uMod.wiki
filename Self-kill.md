@@ -1,3 +1,7 @@
+# Description
+
+# Configuration
+
 ### Mode at witch the specified self kills restriction will be selected.
 
 **0** = None restriction
