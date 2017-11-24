@@ -1,5 +1,7 @@
 # Description
 
+Selfkill management.
+
 # Configuration
 
 ### Mode at witch the specified self kills restriction will be selected.
