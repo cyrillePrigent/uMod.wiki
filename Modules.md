@@ -70,7 +70,7 @@ List of modules :
 
 * [Own](https://github.com/cyrillePrigent/uMod/wiki/Own)
 
-* [Playsound](https://github.com/cyrillePrigent/uMod/wiki/Playsound)
+* [Play sound](https://github.com/cyrillePrigent/uMod/wiki/Play-sound)
 
 * [Private message admin](https://github.com/cyrillePrigent/uMod/wiki/Private-message-admin)
 
