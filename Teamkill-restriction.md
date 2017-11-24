@@ -44,7 +44,7 @@ Valid values | Default value
 
 ### Admin levels at or above specified.
 
-Value will be immune to the teamkill restriction.
+Level value will be immune to the teamkill restriction.
 
 | Default value     
 | -------------
