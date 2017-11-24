@@ -80,6 +80,6 @@ List of modules :
 
 * [Spree record](https://github.com/cyrillePrigent/uMod/wiki/Spree-record)
 
-* [Team kill restriction](https://github.com/cyrillePrigent/uMod/wiki/Team-kill-restriction)
+* [Teamkill restriction](https://github.com/cyrillePrigent/uMod/wiki/Teamkill-restriction)
 
 * [Uneven team](https://github.com/cyrillePrigent/uMod/wiki/Uneven-team)
