@@ -4,13 +4,13 @@ Birthday announcements.
 
 # Additional command
 
-**!addbirthday [name] [birthday] [guid]**
+**!addbirthday [name] [birthday] [guid]** : Add a new birthday in database.
 
 * [name] => Player name
 * [birthday] => Birthday date format is dd-mm-yyyy
 * [guid] => Player guid (optional)
 
-**!removebirthday [name]**
+**!removebirthday [name]** : Remove a birthday from database.
 
 * [name] => Player name
 
