@@ -13,19 +13,19 @@ For all available weapons, ammo are illimited.
 
 # Additional command
 
-**!panzerwar [0-1]** : Enable / disable panzer war.
+**!panzerwar [0-1]** : Enable (1) / disable (0) panzer war.
 
-**!frenzy [0-1]** : Enable / disable frenzy war.
+**!frenzy [0-1]** : Enable (1) / disable (0) frenzy war.
 
-**!grenadewar [0-1]** : Enable / disable grenade war.
+**!grenadewar [0-1]** : Enable (1) / disable (0) grenade war.
 
-**!sniperwar [0-1]** : Enable / disable sniper war.
+**!sniperwar [0-1]** : Enable (1) / disable (0) sniper war.
 
-**!stenwar [0-1]** : Enable / disable sten war.
+**!stenwar [0-1]** : Enable (1) / disable (0) sten war.
 
-**!lugerwar [0-1]** : Enable / disable luger war.
+**!lugerwar [0-1]** : Enable (1) / disable (0) luger war.
 
-**!knifewar [0-1]** : Enable / disable knife war.
+**!knifewar [0-1]** : Enable (1) / disable (0) knife war.
 
 
 # Configuration
