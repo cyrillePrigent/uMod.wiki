@@ -1,26 +1,38 @@
-# checkAdvancedAdrenalineRunFrame (Advanced adrenaline) : 
+# checkAdvancedAdrenalineRunFrame
+
+In Advanced adrenaline module
 
 * Players loop
 * All frames
 
-# checkAdvancedSpawnRunFrame (Advanced spawn) : 
+# checkAdvancedSpawnRunFrame
+
+In Advanced spawn module
 
 * Players loop
 * All frames
 
-# autoPanzerDisableRunFrame (Auto panzer disable) : 
+# autoPanzerDisableRunFrame
+
+In Auto panzer disable module
 
 * All frames
 
-# checkBirthdayRunFrame (Birthday) : 
+# checkBirthdayRunFrame
+
+In Birthday module
 
 * All frames if birthday announcement
 
-# disableVoteRunFrame (Disable vote) : 
+# disableVoteRunFrame
+
+In Disable vote module
 
 * All frames
 
-# checkDisarmRunFrame (Disarm) : 
+# checkDisarmRunFrame
+
+In Disarm module
 
 * All frames if a player is disarmed
 * Sample rate : 2 seconds
