@@ -83,3 +83,7 @@ List of modules :
 * [Teamkill restriction](https://github.com/cyrillePrigent/uMod/wiki/Teamkill-restriction)
 
 * [Uneven team](https://github.com/cyrillePrigent/uMod/wiki/Uneven-team)
+
+***
+
+[List of modules RunFrame](https://github.com/cyrillePrigent/uMod/wiki/List-of-modules-RunFrame)
