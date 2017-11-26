@@ -12,7 +12,7 @@ File | Cleaned up | Checked
 ---- | ---------- | -------
 addbirthday.lua | |
 burn.lua | |
-crazygravity.lua | |
+crazygravity.lua | Ok | Ok
 disarm.lua | |
 disarm_reset.lua | |
 frenzy.lua | |
@@ -102,7 +102,7 @@ anti_unmute.lua | |
 auto_panzer_disable.lua | |
 birthday.lua | |
 commands.lua | |
-crazygravity.lua | |
+crazygravity.lua | Ok | Ok
 curse_filter.lua | |
 death_spree.lua | |
 disable_vote.lua | |
