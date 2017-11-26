@@ -6,13 +6,29 @@ command
 
 both
 
-addbirthday.lua   goto.lua        own_stop.lua              slap.lua
-burn.lua          grenadewar.lua  panzerwar.lua             sniperwar.lua
-crazygravity.lua  iwant.lua       readconfig.lua            spec999.lua
-disarm.lua        knifewar.lua    rearm.lua                 specall.lua
-disarm_reset.lua  lugerwar.lua    removebirthday.lua        spree_restart.lua
-frenzy.lua        own.lua         revive_sprees_record.lua  stenwar.lua
-gib.lua           own_reset.lua   setlevel.lua
+addbirthday.lua
+burn.lua
+crazygravity.lua
+disarm.lua
+disarm_reset.lua
+frenzy.lua
+gib.lua
+goto.lua
+grenadewar.lua
+iwant.lua
+knifewar.lua
+lugerwar.lua
+own.lua
+
+own_reset.lua   setlevel.lua
+own_stop.lua              slap.lua
+panzerwar.lua             sniperwar.lua
+readconfig.lua            spec999.lua
+rearm.lua                 specall.lua
+removebirthday.lua        spree_restart.lua
+revive_sprees_record.lua  stenwar.lua
+
+
 
 client
 
