@@ -1,63 +1,134 @@
-commands.cfg
-core.lua
-umod.cfg
+In umod directory :
 
-command
+File | Cleaned up | Checked
+---- | ---------- | -------
+commands.cfg | |
+core.lua | |
+umod.cfg | |
 
-both
+In umod/command/both directory :
 
-addbirthday.lua
-burn.lua
-crazygravity.lua
-disarm.lua
-disarm_reset.lua
-frenzy.lua
-gib.lua
-goto.lua
-grenadewar.lua
-iwant.lua
-knifewar.lua
-lugerwar.lua
-own.lua
+File | Cleaned up | Checked
+---- | ---------- | -------
+addbirthday.lua | |
+burn.lua | |
+crazygravity.lua | |
+disarm.lua | |
+disarm_reset.lua | |
+frenzy.lua | |
+gib.lua | |
+goto.lua | |
+grenadewar.lua | |
+iwant.lua | |
+knifewar.lua | |
+lugerwar.lua | |
+own.lua | |
+own_reset.lua | |
+own_stop.lua | |
+panzerwar.lua | |
+readconfig.lua | |
+rearm.lua | |
+removebirthday.lua | |
+revive_sprees_record.lua | |
+setlevel.lua | |
+slap.lua | |
+sniperwar.lua | |
+spec999.lua | |
+specall.lua | |
+spree_restart.lua | |
+stenwar.lua | |
 
-own_reset.lua   setlevel.lua
-own_stop.lua              slap.lua
-panzerwar.lua             sniperwar.lua
-readconfig.lua            spec999.lua
-rearm.lua                 specall.lua
-removebirthday.lua        spree_restart.lua
-revive_sprees_record.lua  stenwar.lua
+In umod/command/client directory :
 
+File | Cleaned up | Checked
+---- | ---------- | -------
+about.lua | |
+admins.lua | |
+admintest.lua | |
+ban.lua | |
+cheats.lua | |
+date.lua | |
+finger.lua | |
+getguid.lua | |
+getip.lua | |
+gravity.lua | |
+kick.lua | |
+knockback.lua | |
+laser.lua | |
+listcmds.lua | |
+makereferee.lua | |
+makeshoutcaster.lua | |
+mute.lua | |
+players.lua | |
+pmute.lua | |
+putallies.lua | |
+putaxis.lua | |
+putspec.lua | |
+removereferee.lua | |
+removeshoutcaster.lua | |
+revive_sprees_record.lua | |
+revive_sprees_stats.lua | |
+speed.lua | |
+spree_record.lua | |
+timelimit.lua | |
+time.lua | |
+tk_index.lua | |
+unmute.lua | |
+warn.lua | |
 
+In umod/command/console directory :
 
-client
+File | Cleaned up | Checked
+---- | ---------- | -------
+revive_sprees_all.lua | |
+revive_sprees.lua | |
+showadmins.lua | |
 
-about.lua      gravity.lua          pmute.lua                 spree_record.lua
-admins.lua     kick.lua             putallies.lua             timelimit.lua
-admintest.lua  knockback.lua        putaxis.lua               time.lua
-ban.lua        laser.lua            putspec.lua               tk_index.lua
-cheats.lua     listcmds.lua         removereferee.lua         unmute.lua
-date.lua       makereferee.lua      removeshoutcaster.lua     warn.lua
-finger.lua     makeshoutcaster.lua  revive_sprees_record.lua
-getguid.lua    mute.lua             revive_sprees_stats.lua
-getip.lua      players.lua          speed.lua
+In umod/mods directory :
 
+File | Cleaned up | Checked
+---- | ---------- | -------
+etpro.lua | |
 
-console
+In umod/modules directory :
 
-revive_sprees_all.lua  revive_sprees.lua  showadmins.lua
-
-mods
-
-etpro.lua
-
-modules
-
-admins.lua                    crazygravity.lua       flak_monkey.lua        log.lua                       selfkill
-advanced_adrenaline.lua       curse_filter.lua       game_mode.lua          multikill.lua                 spree_record.lua
-advanced_private_message.lua  death_spree.lua        gib_protector.lua      mute.lua                      teamkill_restriction.lua
-advanced_spawn.lua            disable_vote.lua       killer_hp_display.lua  name_stealing_protection.lua  uneven_team.lua
-anti_unmute.lua               disarm.lua             killing_spree.lua      own.lua
-auto_panzer_disable.lua       dynamite_timer.lua     know_guids.lua         playsound.lua
-birthday.lua                  end_round_shuffle.lua  landmines_limit.lua    private_message_admin.lua
-commands.lua                  first_blood.lua        last_blood.lua         revive_spree.lua
+File | Cleaned up | Checked
+---- | ---------- | -------
+admins.lua | |
+advanced_adrenaline.lua | |
+advanced_private_message.lua | |
+advanced_spawn.lua | |
+anti_unmute.lua | |
+auto_panzer_disable.lua | |
+birthday.lua | |
+commands.lua | |
+crazygravity.lua | |
+curse_filter.lua | |
+death_spree.lua | |
+disable_vote.lua | |
+disarm.lua | |
+dynamite_timer.lua | |
+end_round_shuffle.lua | |
+first_blood.lua | |
+flak_monkey.lua | |
+game_mode.lua | |
+gib_protector.lua | |
+killer_hp_display.lua | |
+killing_spree.lua | |
+know_guids.lua | |
+landmines_limit.lua | |
+last_blood.lua | |
+log.lua | |
+multikill.lua | |
+mute.lua | |
+name_stealing_protection.lua | |
+own.lua | |
+playsound.lua | |
+private_message_admin.lua | |
+revive_spree.lua | |
+selfkill/disabled.lua | |
+selfkill/in_fight.lua | |
+selfkill/limit.lua | |
+spree_record.lua | |
+teamkill_restriction.lua | |
+uneven_team.lua | |
