@@ -42,15 +42,15 @@ In umod/command/client directory :
 
 File | Cleaned up | Checked
 ---- | ---------- | -------
-about.lua | |
+about.lua | Ok | Ok
 admins.lua | |
 admintest.lua | |
 ban.lua | |
 cheats.lua | |
-date.lua | |
+date.lua | Ok | Ok
 finger.lua | |
-getguid.lua | |
-getip.lua | |
+getguid.lua | Ok | Ok
+getip.lua | Ok | Ok
 gravity.lua | |
 kick.lua | |
 knockback.lua | |
@@ -71,7 +71,7 @@ revive_sprees_stats.lua | |
 speed.lua | |
 spree_record.lua | |
 timelimit.lua | |
-time.lua | |
+time.lua | Ok | Ok
 tk_index.lua | |
 unmute.lua | |
 warn.lua | |
