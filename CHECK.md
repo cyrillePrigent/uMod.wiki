@@ -17,9 +17,9 @@ disarm.lua | |
 disarm_reset.lua | |
 frenzy.lua | |
 gib.lua | |
-goto.lua | |
+goto.lua | Ok | Ok
 grenadewar.lua | |
-iwant.lua | |
+iwant.lua | Ok | Ok
 knifewar.lua | |
 lugerwar.lua | |
 own.lua | |
