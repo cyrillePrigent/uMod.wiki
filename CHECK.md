@@ -33,8 +33,8 @@ revive_sprees_record.lua | |
 setlevel.lua | |
 slap.lua | |
 sniperwar.lua | |
-spec999.lua | |
-specall.lua | |
+spec999.lua | Ok |
+specall.lua | Ok | Ok
 spree_restart.lua | |
 stenwar.lua | |
 
@@ -61,9 +61,9 @@ makeshoutcaster.lua | |
 mute.lua | |
 players.lua | |
 pmute.lua | |
-putallies.lua | |
-putaxis.lua | |
-putspec.lua | |
+putallies.lua | Ok | Ok
+putaxis.lua | Ok | Ok
+putspec.lua | Ok | Ok
 removereferee.lua | |
 removeshoutcaster.lua | |
 revive_sprees_record.lua | |
