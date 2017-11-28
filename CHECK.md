@@ -10,7 +10,6 @@ In umod/command/both directory :
 
 File | Cleaned up | Checked
 ---- | ---------- | -------
-addbirthday.lua | |
 burn.lua | |
 crazygravity.lua | Ok | Ok
 disarm.lua | |
@@ -28,8 +27,9 @@ own_stop.lua | |
 panzerwar.lua | |
 readconfig.lua | |
 rearm.lua | |
-removebirthday.lua | |
+removebirthday.lua | Ok | Ok
 revive_sprees_record.lua | |
+setbirthday.lua | Ok | Ok
 setlevel.lua | |
 slap.lua | |
 sniperwar.lua | |
@@ -100,7 +100,7 @@ advanced_private_message.lua | |
 advanced_spawn.lua | |
 anti_unmute.lua | |
 auto_panzer_disable.lua | |
-birthday.lua | |
+birthday.lua | Ok | Ok
 commands.lua | |
 crazygravity.lua | Ok | Ok
 curse_filter.lua | |
