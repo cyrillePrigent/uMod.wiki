@@ -5,9 +5,9 @@ Everyone start with a tk index of 0 and will increase or decrease by a certain n
 
 Action | Point
 ------ | -----
- Airstrike or Artillery | -0.65
  Grenade, panzer, mg42, riflenade, or mortar | -0.75
- Mines | -0
+ Airstrike or Artillery | -0.5
+ Mines or Dynamite | -0
  All other weapons | -1
  Non teamkills or Revives | +1
 
