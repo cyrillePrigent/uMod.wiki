@@ -9,7 +9,7 @@ Action | Point
  Airstrike or Artillery | -0.5
  Mines or Dynamite | -0
  All other weapons | -1
- Non teamkills or Revives | +1
+ No teamkills or Revives | +1
 
 Offenders will be warned prior to being kicked via message.
 
