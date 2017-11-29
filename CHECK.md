@@ -74,7 +74,7 @@ speed.lua | |
 spree_record.lua | |
 timelimit.lua | |
 time.lua | Ok | Ok
-tk_index.lua | |
+tk_index.lua | Ok | Ok
 unmute.lua | |
 warn.lua | |
 
@@ -132,5 +132,5 @@ selfkill/disabled.lua | |
 selfkill/in_fight.lua | |
 selfkill/limit.lua | |
 spree_record.lua | |
-teamkill_restriction.lua | |
+teamkill_restriction.lua | Ok | Ok
 uneven_team.lua | |
