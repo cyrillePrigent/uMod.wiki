@@ -1,4 +1,4 @@
-Progression : 25 / 105
+Progression : 29 / 105
 
 In umod directory :
 
@@ -58,16 +58,16 @@ kick.lua | |
 knockback.lua | |
 laser.lua | |
 listcmds.lua | |
-makereferee.lua | |
-makeshoutcaster.lua | |
+makereferee.lua | Ok | Ok
+makeshoutcaster.lua | Ok | Ok
 mute.lua | |
 players.lua | |
 pmute.lua | |
 putallies.lua | Ok | Ok
 putaxis.lua | Ok | Ok
 putspec.lua | Ok | Ok
-removereferee.lua | |
-removeshoutcaster.lua | |
+removereferee.lua | Ok | Ok
+removeshoutcaster.lua | Ok | Ok
 revive_sprees_record.lua | |
 revive_sprees_stats.lua | |
 speed.lua | |
