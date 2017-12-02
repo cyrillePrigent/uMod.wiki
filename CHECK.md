@@ -1,4 +1,4 @@
-Progression : 18 / 105
+Progression : 25 / 105
 
 In umod directory :
 
@@ -12,20 +12,20 @@ In umod/command/both directory :
 
 File | Cleaned up | Checked
 ---- | ---------- | -------
-burn.lua | |
+burn.lua | Ok | Ok
 crazygravity.lua | Ok | Ok
 disarm.lua | |
 disarm_reset.lua | |
 frenzy.lua | |
-gib.lua | |
+gib.lua | Ok | Ok
 goto.lua | Ok | Ok
 grenadewar.lua | |
 iwant.lua | Ok | Ok
 knifewar.lua | |
 lugerwar.lua | |
-own.lua | |
-own_reset.lua | |
-own_stop.lua | |
+own.lua | Ok | Ok
+own_reset.lua | Ok | Ok
+own_stop.lua | Ok | Ok
 panzerwar.lua | |
 readconfig.lua | |
 rearm.lua | |
@@ -33,7 +33,7 @@ removebirthday.lua | Ok | Ok
 revive_sprees_record.lua | |
 setbirthday.lua | Ok | Ok
 setlevel.lua | |
-slap.lua | |
+slap.lua | Ok | Ok
 sniperwar.lua | |
 spec999.lua | Ok |
 specall.lua | Ok | Ok
@@ -124,7 +124,7 @@ log.lua | |
 multikill.lua | |
 mute.lua | |
 name_stealing_protection.lua | |
-own.lua | |
+own.lua | Ok | Ok
 playsound.lua | |
 private_message_admin.lua | |
 revive_spree.lua | |
