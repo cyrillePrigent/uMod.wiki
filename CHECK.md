@@ -14,8 +14,8 @@ File | Cleaned up | Checked
 ---- | ---------- | -------
 burn.lua | Ok | Ok
 crazygravity.lua | Ok | Ok
-disarm.lua | |
-disarm_reset.lua | |
+disarm.lua | Ok | Ok
+disarm_reset.lua | Ok | Ok
 frenzy.lua | |
 gib.lua | Ok | Ok
 goto.lua | Ok | Ok
@@ -28,7 +28,7 @@ own_reset.lua | Ok | Ok
 own_stop.lua | Ok | Ok
 panzerwar.lua | |
 readconfig.lua | |
-rearm.lua | |
+rearm.lua | Ok | Ok
 removebirthday.lua | Ok | Ok
 revive_sprees_record.lua | |
 setbirthday.lua | Ok | Ok
@@ -109,7 +109,7 @@ crazygravity.lua | Ok | Ok
 curse_filter.lua | |
 death_spree.lua | |
 disable_vote.lua | |
-disarm.lua | |
+disarm.lua | Ok | Ok
 dynamite_timer.lua | |
 end_round_shuffle.lua | |
 first_blood.lua | |
