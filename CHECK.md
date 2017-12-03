@@ -1,4 +1,4 @@
-Progression : 29 / 105
+Progression : 39 / 106
 
 In umod directory :
 
@@ -47,16 +47,16 @@ File | Cleaned up | Checked
 about.lua | Ok | Ok
 admins.lua | |
 admintest.lua | |
-ban.lua | |
-cheats.lua | |
+ban.lua | Ok | Ok
+cheats.lua | Ok | Ok
 date.lua | Ok | Ok
 finger.lua | |
 getguid.lua | Ok | Ok
 getip.lua | Ok | Ok
-gravity.lua | |
-kick.lua | |
-knockback.lua | |
-laser.lua | |
+gravity.lua | Ok | Ok
+kick.lua | Ok | Ok
+knockback.lua | Ok | Ok
+laser.lua | Ok | Ok
 listcmds.lua | |
 makereferee.lua | Ok | Ok
 makeshoutcaster.lua | Ok | Ok
@@ -70,13 +70,14 @@ removereferee.lua | Ok | Ok
 removeshoutcaster.lua | Ok | Ok
 revive_sprees_record.lua | |
 revive_sprees_stats.lua | |
-speed.lua | |
+speed.lua | Ok | Ok
 spree_record.lua | |
-timelimit.lua | |
+timelimit.lua | Ok | Ok
 time.lua | Ok | Ok
 tk_index.lua | Ok | Ok
+unban.lua | Ok | Ok
 unmute.lua | |
-warn.lua | |
+warn.lua | Ok | Ok
 
 In umod/command/console directory :
 
