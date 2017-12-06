@@ -11,3 +11,4 @@
 
 * End of round process
 1. et_RunFrame with gamestate = 3
+2. et_ShutdownGame
