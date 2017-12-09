@@ -1,4 +1,4 @@
-Progression : 43 / 106
+Progression : 47 / 106
 
 In umod directory :
 
@@ -60,9 +60,9 @@ laser.lua | Ok | Ok
 listcmds.lua | |
 makereferee.lua | Ok | Ok
 makeshoutcaster.lua | Ok | Ok
-mute.lua | |
+mute.lua | Ok | Ok
 players.lua | |
-pmute.lua | |
+pmute.lua | Ok | Ok
 putallies.lua | Ok | Ok
 putaxis.lua | Ok | Ok
 putspec.lua | Ok | Ok
@@ -76,7 +76,7 @@ timelimit.lua | Ok | Ok
 time.lua | Ok | Ok
 tk_index.lua | Ok | Ok
 unban.lua | Ok | Ok
-unmute.lua | |
+unmute.lua | Ok | Ok
 warn.lua | Ok | Ok
 
 In umod/command/console directory :
@@ -123,7 +123,7 @@ landmines_limit.lua | |
 last_blood.lua | |
 log.lua | |
 multikill.lua | |
-mute.lua | |
+mute.lua | Ok | Ok
 name_stealing_protection.lua | |
 own.lua | Ok | Ok
 playsound.lua | |
