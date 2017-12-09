@@ -1,4 +1,4 @@
-Progression : 47 / 106
+Progression : 48 / 106
 
 In umod directory :
 
@@ -27,7 +27,7 @@ own.lua | Ok | Ok
 own_reset.lua | Ok | Ok
 own_stop.lua | Ok | Ok
 panzerwar.lua | |
-readconfig.lua | |
+readconfig.lua | Ok | Ok
 rearm.lua | Ok | Ok
 removebirthday.lua | Ok | Ok
 revive_sprees_record.lua | |
