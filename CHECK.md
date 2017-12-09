@@ -1,4 +1,4 @@
-Progression : 48 / 106
+Progression : 49 / 106
 
 In umod directory :
 
@@ -57,7 +57,7 @@ gravity.lua | Ok | Ok
 kick.lua | Ok | Ok
 knockback.lua | Ok | Ok
 laser.lua | Ok | Ok
-listcmds.lua | |
+listcmds.lua | Ok | Ok
 makereferee.lua | Ok | Ok
 makeshoutcaster.lua | Ok | Ok
 mute.lua | Ok | Ok
