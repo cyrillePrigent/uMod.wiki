@@ -1,4 +1,4 @@
-Progression : 49 / 106
+Progression : 54 / 106
 
 In umod directory :
 
@@ -32,7 +32,7 @@ rearm.lua | Ok | Ok
 removebirthday.lua | Ok | Ok
 revive_sprees_record.lua | |
 setbirthday.lua | Ok | Ok
-setlevel.lua | |
+setlevel.lua | Ok | Ok
 slap.lua | Ok | Ok
 sniperwar.lua | |
 spec999.lua | Ok |
@@ -45,12 +45,12 @@ In umod/command/client directory :
 File | Cleaned up | Checked
 ---- | ---------- | -------
 about.lua | Ok | Ok
-admins.lua | |
-admintest.lua | |
+admins.lua | Ok | Ok
+admintest.lua | Ok | Ok
 ban.lua | Ok | Ok
 cheats.lua | Ok | Ok
 date.lua | Ok | Ok
-finger.lua | |
+finger.lua | Ok | Ok
 getguid.lua | Ok | Ok
 getip.lua | Ok | Ok
 gravity.lua | Ok | Ok
@@ -85,7 +85,7 @@ File | Cleaned up | Checked
 ---- | ---------- | -------
 revive_sprees_all.lua | |
 revive_sprees.lua | |
-showadmins.lua | |
+showadmins.lua | Ok | Ok
 
 In umod/mods directory :
 
@@ -97,7 +97,7 @@ In umod/modules directory :
 
 File | Cleaned up | Checked
 ---- | ---------- | -------
-admins.lua | |
+admins.lua | Ok | Ok
 advanced_adrenaline.lua | |
 advanced_private_message.lua | |
 advanced_spawn.lua | |
