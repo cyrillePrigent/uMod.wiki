@@ -6,6 +6,7 @@ fb | First blood
 fm | Flak monkey
 ks | Killing spree
 kg | Know guids
+khp | Display killer Hp
 lb | Last blood
 mk | Multi kill
 tk | Teamkill restriction
