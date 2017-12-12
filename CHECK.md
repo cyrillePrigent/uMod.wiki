@@ -1,4 +1,4 @@
-Progression : 54 / 106
+Progression : 58 / 106
 
 In umod directory :
 
@@ -110,17 +110,17 @@ curse_filter.lua | |
 death_spree.lua | |
 disable_vote.lua | |
 disarm.lua | Ok | Ok
+display_killer_hp.lua | Ok | Ok
 dynamite_timer.lua | |
-end_round_shuffle.lua | |
-first_blood.lua | |
+end_round_shuffle.lua | Ok | Ok
+first_blood.lua | Ok | Ok
 flak_monkey.lua | |
 game_mode.lua | |
 gib_protector.lua | |
-killer_hp_display.lua | |
 killing_spree.lua | |
 know_guids.lua | |
 landmines_limit.lua | |
-last_blood.lua | |
+last_blood.lua | Ok | Ok
 log.lua | |
 multikill.lua | |
 mute.lua | Ok | Ok
