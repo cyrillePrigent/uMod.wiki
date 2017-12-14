@@ -1,4 +1,4 @@
-Progression : 58 / 106
+Progression : 61 / 107
 
 In umod directory :
 
@@ -83,6 +83,8 @@ In umod/command/console directory :
 
 File | Cleaned up | Checked
 ---- | ---------- | -------
+playsound.lua | |
+playsound_env.lua | |
 revive_sprees_all.lua | |
 revive_sprees.lua | |
 showadmins.lua | Ok | Ok
@@ -98,10 +100,10 @@ In umod/modules directory :
 File | Cleaned up | Checked
 ---- | ---------- | -------
 admins.lua | Ok | Ok
-advanced_adrenaline.lua | |
+advanced_adrenaline.lua | Ok | Ok
 advanced_private_message.lua | |
-advanced_spawn.lua | |
-anti_unmute.lua | |
+advanced_spawn.lua | Ok | Ok
+anti_unmute.lua | Ok | Ok
 auto_panzer_disable.lua | |
 birthday.lua | Ok | Ok
 commands.lua | |
@@ -126,7 +128,6 @@ multikill.lua | |
 mute.lua | Ok | Ok
 name_stealing_protection.lua | |
 own.lua | Ok | Ok
-playsound.lua | |
 private_message_admin.lua | |
 revive_spree.lua | |
 selfkill/disabled.lua | |
