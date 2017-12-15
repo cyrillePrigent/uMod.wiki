@@ -1,4 +1,4 @@
-Progression : 61 / 107
+Progression : 66 / 110
 
 In umod directory :
 
@@ -63,6 +63,8 @@ makeshoutcaster.lua | Ok | Ok
 mute.lua | Ok | Ok
 players.lua | |
 pmute.lua | Ok | Ok
+private_message.lua | Ok | Ok
+private_message_admin.lua | Ok | Ok
 putallies.lua | Ok | Ok
 putaxis.lua | Ok | Ok
 putspec.lua | Ok | Ok
@@ -85,6 +87,8 @@ File | Cleaned up | Checked
 ---- | ---------- | -------
 playsound.lua | |
 playsound_env.lua | |
+private_message.lua | Ok | Ok
+private_message_admin.lua | Ok | Ok
 revive_sprees_all.lua | |
 revive_sprees.lua | |
 showadmins.lua | Ok | Ok
@@ -101,7 +105,7 @@ File | Cleaned up | Checked
 ---- | ---------- | -------
 admins.lua | Ok | Ok
 advanced_adrenaline.lua | Ok | Ok
-advanced_private_message.lua | |
+advanced_private_message.lua | Ok | Ok
 advanced_spawn.lua | Ok | Ok
 anti_unmute.lua | Ok | Ok
 auto_panzer_disable.lua | |
@@ -128,7 +132,6 @@ multikill.lua | |
 mute.lua | Ok | Ok
 name_stealing_protection.lua | |
 own.lua | Ok | Ok
-private_message_admin.lua | |
 revive_spree.lua | |
 selfkill/disabled.lua | |
 selfkill/in_fight.lua | |
