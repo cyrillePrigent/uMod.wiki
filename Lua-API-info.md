@@ -41,6 +41,7 @@ Grenade pineapple | 9
 Sten | 10
 Medic seringue | 11
 Ammo | 12
+Arty | 13
 Silenced Luger | 14
 Dynamite | 15
 Medkit | 19
