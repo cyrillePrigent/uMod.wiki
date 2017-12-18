@@ -51,7 +51,7 @@ M1 Garand silenter | 25
 Landmine | 26
 Satchel | 27
 Satchel remote | 28
-Smoke gaz | 30
+Smoke bomb | 30
 MG42 | 31
 K43 silenter | 32
 FG42 | 33
