@@ -25,7 +25,7 @@ Engineer | 2
 Field Ops | 3
 Cover Ops | 4
 
-* s.weapon (used for sess.latchPlayerWeapon & sess.latchPlayerWeapon2)
+* s.weapon (used for sess.latchPlayerWeapon, sess.latchPlayerWeapon2, ps.ammoclip & ps.ammo)
 
 Weapon | Value
 ----- | -----
