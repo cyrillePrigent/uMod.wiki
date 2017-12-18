@@ -43,7 +43,7 @@ Ammo | 12
 Silenced Luger | 14
 Dynamite | 15
 Medkit | 19
-Plier | 21
+Pliers | 21
 Airstrike marker | 22
 K43 | 23
 M1 Garand | 24
