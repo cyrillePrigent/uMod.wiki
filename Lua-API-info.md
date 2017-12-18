@@ -68,4 +68,6 @@ K43 scope | 43
 FG42 scope | 44
 Mortar set | 45
 Medic adrenaline | 46
+Akimbo silenced Colt | 47
+Akimbo silenced Luger | 48
 Mobile MG42 set | 49
