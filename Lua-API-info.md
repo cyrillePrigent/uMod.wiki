@@ -40,23 +40,23 @@ Grenade pineapple | 9
 Sten | 10
 Medic seringue | 11
 Ammo | 12
-Luger silenter | 14
+Silenced Luger | 14
 Dynamite | 15
 Medkit | 19
 Plier | 21
 Airstrike marker | 22
 K43 | 23
 M1 Garand | 24
-M1 Garand silenter | 25
+Silenced M1 Garand | 25
 Landmine | 26
 Satchel | 27
 Satchel remote | 28
 Smoke bomb | 30
 MG42 | 31
-K43 silenter | 32
+Silenced K43 | 32
 FG42 | 33
 Mortar | 35
-Colt silenter | 41
+Silenced colt | 41
 M1 Garand scope | 42
 K43 scope | 43
 FG42 scope | 44
