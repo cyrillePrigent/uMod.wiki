@@ -61,5 +61,5 @@ M1 Garand scope | 42
 K43 scope | 43
 FG42 scope | 44
 Mortar set | 45
-Adrenaline | 46
+Medic adrenaline | 46
 MG42 set | 49
