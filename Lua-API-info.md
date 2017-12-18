@@ -29,19 +29,37 @@ Cover Ops | 4
 
 Weapon | Value
 ----- | -----
+Knife | 1
 Luger | 2
 MP40 | 3
 Panzerfaust | 5
 Flametrower | 6
 Colt | 7
 Thomson | 8
+Grenade | 9
 Sten | 10
-Luger Silented | 14
+Seringue | 11
+Ammo | 12
+Luger silented | 14
+Dynamite | 15
+Medpack | 19
+Pince | 21
+Airstrike marker | 22
 K43 | 23
 M1 Garand | 24
-M1 Garand scope | 25
+M1 Garand silented | 25
+Mine | 26
+Satchel | 27
+Satchel remote | 28
+Smoke gaz | 30
 MG42 | 31
-K43 scope | 32
+K43 silented | 32
 FG42 | 33
 Mortar | 35
 Colt silented | 41
+M1 Garand scope | 42
+K43 scope | 43
+FG42 scope | 44
+Mortar set | 45
+Adrenaline | 46
+MG42 set | 49
