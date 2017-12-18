@@ -36,7 +36,7 @@ Panzerfaust | 5
 Flametrower | 6
 Colt | 7
 Thomson | 8
-Grenade | 9
+Grenade pineapple | 9
 Sten | 10
 Seringue | 11
 Ammo | 12
