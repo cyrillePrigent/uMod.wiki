@@ -13,7 +13,9 @@
 1. et_RunFrame with gamestate = 3
 2. et_ShutdownGame
 
-# sess.latchPlayerType
+# Entity Fieldnames
+
+* sess.latchPlayerType
 
 Class | Value
 ----- | -----
@@ -23,7 +25,7 @@ Engineer | 2
 Field Ops | 3
 Cover Ops | 4
 
-# sess.latchPlayerWeapon
+* sess.latchPlayerWeapon
 
 Weapon | Value
 ----- | -----
