@@ -32,6 +32,7 @@ Weapon | Value
 Knife | 1
 Luger | 2
 MP40 | 3
+Grenade launcher (Axis grenade) | 4
 Panzerfaust | 5
 Flametrower | 6
 Colt | 7
@@ -43,6 +44,7 @@ Ammo | 12
 Silenced Luger | 14
 Dynamite | 15
 Medkit | 19
+Binoculars | 20
 Pliers | 21
 Smoke marker (Airstrike) | 22
 K43 | 23
@@ -56,6 +58,8 @@ MG42 | 31
 Silenced K43 | 32
 FG42 | 33
 Mortar | 35
+K43 riffle | 39
+M1 Garand riffle | 40
 Silenced colt | 41
 M1 Garand scope | 42
 K43 scope | 43
