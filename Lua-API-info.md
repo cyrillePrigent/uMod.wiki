@@ -42,7 +42,7 @@ Medic seringue | 11
 Ammo | 12
 Luger silenter | 14
 Dynamite | 15
-Medpack | 19
+Medkit | 19
 Pince | 21
 Airstrike marker | 22
 K43 | 23
