@@ -58,6 +58,8 @@ MG42 | 31
 Silenced K43 | 32
 FG42 | 33
 Mortar | 35
+Akimbo Colt | 37
+Akimbo Luger | 38
 K43 riffle | 39
 M1 Garand riffle | 40
 Silenced colt | 41
