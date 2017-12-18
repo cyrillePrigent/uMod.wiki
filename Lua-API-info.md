@@ -44,7 +44,7 @@ Silenced Luger | 14
 Dynamite | 15
 Medkit | 19
 Pliers | 21
-Airstrike marker | 22
+Smoke marker (Airstrike) | 22
 K43 | 23
 M1 Garand | 24
 Silenced M1 Garand | 25
