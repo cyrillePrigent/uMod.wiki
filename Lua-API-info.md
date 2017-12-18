@@ -43,12 +43,12 @@ Ammo | 12
 Luger silenter | 14
 Dynamite | 15
 Medkit | 19
-Pince | 21
+Plier | 21
 Airstrike marker | 22
 K43 | 23
 M1 Garand | 24
 M1 Garand silenter | 25
-Mine | 26
+Landmine | 26
 Satchel | 27
 Satchel remote | 28
 Smoke gaz | 30
