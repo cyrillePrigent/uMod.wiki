@@ -37,7 +37,7 @@ Panzerfaust | 5
 Flametrower | 6
 Colt | 7
 Thomson | 8
-Grenade pineapple | 9
+Grenade pineapple (Allies grenade) | 9
 Sten | 10
 Medic seringue | 11
 Ammo | 12
