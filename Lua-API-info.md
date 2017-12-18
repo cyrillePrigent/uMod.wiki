@@ -38,7 +38,7 @@ Colt | 7
 Thomson | 8
 Grenade pineapple | 9
 Sten | 10
-Seringue | 11
+Medic seringue | 11
 Ammo | 12
 Luger silented | 14
 Dynamite | 15
