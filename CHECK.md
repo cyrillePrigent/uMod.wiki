@@ -1,4 +1,4 @@
-Progression : 66 / 110
+Progression : 74 / 110
 
 In umod directory :
 
@@ -16,17 +16,17 @@ burn.lua | Ok | Ok
 crazygravity.lua | Ok | Ok
 disarm.lua | Ok | Ok
 disarm_reset.lua | Ok | Ok
-frenzy.lua | |
+frenzy.lua | Ok | Ok
 gib.lua | Ok | Ok
 goto.lua | Ok | Ok
-grenadewar.lua | |
+grenadewar.lua | Ok | Ok
 iwant.lua | Ok | Ok
-knifewar.lua | |
-lugerwar.lua | |
+knifewar.lua | Ok | Ok
+lugerwar.lua | Ok | Ok
 own.lua | Ok | Ok
 own_reset.lua | Ok | Ok
 own_stop.lua | Ok | Ok
-panzerwar.lua | |
+panzerwar.lua | Ok | Ok
 readconfig.lua | Ok | Ok
 rearm.lua | Ok | Ok
 removebirthday.lua | Ok | Ok
@@ -34,11 +34,11 @@ revive_sprees_record.lua | |
 setbirthday.lua | Ok | Ok
 setlevel.lua | Ok | Ok
 slap.lua | Ok | Ok
-sniperwar.lua | |
+sniperwar.lua | Ok | Ok
 spec999.lua | Ok |
 specall.lua | Ok | Ok
 spree_restart.lua | |
-stenwar.lua | |
+stenwar.lua | Ok | Ok
 
 In umod/command/client directory :
 
@@ -121,7 +121,7 @@ dynamite_timer.lua | |
 end_round_shuffle.lua | Ok | Ok
 first_blood.lua | Ok | Ok
 flak_monkey.lua | |
-game_mode.lua | |
+game_mode.lua | Ok | Ok
 gib_protector.lua | |
 killing_spree.lua | |
 know_guids.lua | |
