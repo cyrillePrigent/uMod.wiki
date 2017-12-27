@@ -1,4 +1,4 @@
-Progression : 78 / 110
+Progression : 79 / 110
 
 In umod directory :
 
@@ -129,7 +129,7 @@ know_guids.lua | |
 landmines_limit.lua | |
 last_blood.lua | Ok | Ok
 log.lua | |
-multikill.lua | |
+multikill.lua | Ok | Ok
 mute.lua | Ok | Ok
 name_stealing_protection.lua | |
 own.lua | Ok | Ok
