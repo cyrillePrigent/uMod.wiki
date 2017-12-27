@@ -1,4 +1,4 @@
-Progression : 74 / 110
+Progression : 78 / 110
 
 In umod directory :
 
@@ -37,7 +37,7 @@ slap.lua | Ok | Ok
 sniperwar.lua | Ok | Ok
 spec999.lua | Ok |
 specall.lua | Ok | Ok
-spree_restart.lua | |
+spree_reset.lua | Ok | Ok
 stenwar.lua | Ok | Ok
 
 In umod/command/client directory :
@@ -73,7 +73,8 @@ removeshoutcaster.lua | Ok | Ok
 revive_sprees_record.lua | |
 revive_sprees_stats.lua | |
 speed.lua | Ok | Ok
-spree_record.lua | |
+spree_record.lua | Ok | Ok
+spree.lua | Ok | Ok
 timelimit.lua | Ok | Ok
 time.lua | Ok | Ok
 tk_index.lua | Ok | Ok
@@ -123,7 +124,7 @@ first_blood.lua | Ok | Ok
 flak_monkey.lua | |
 game_mode.lua | Ok | Ok
 gib_protector.lua | |
-killing_spree.lua | |
+killing_spree.lua | Ok | Ok
 know_guids.lua | |
 landmines_limit.lua | |
 last_blood.lua | Ok | Ok
@@ -136,6 +137,5 @@ revive_spree.lua | |
 selfkill/disabled.lua | |
 selfkill/in_fight.lua | |
 selfkill/limit.lua | |
-spree_record.lua | |
 teamkill_restriction.lua | Ok | Ok
 uneven_team.lua | |
