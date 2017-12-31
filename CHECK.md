@@ -1,4 +1,4 @@
-Progression : 79 / 110
+Progression : 80 / 110
 
 In umod directory :
 
@@ -125,7 +125,7 @@ flak_monkey.lua | |
 game_mode.lua | Ok | Ok
 gib_protector.lua | |
 killing_spree.lua | Ok | Ok
-know_guids.lua | |
+know_guids.lua | Ok | Ok
 landmines_limit.lua | |
 last_blood.lua | Ok | Ok
 log.lua | |
