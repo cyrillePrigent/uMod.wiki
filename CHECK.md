@@ -1,4 +1,4 @@
-Progression : 87 / 110
+Progression : 88 / 110
 
 In umod directory :
 
@@ -115,7 +115,7 @@ commands.lua | |
 crazygravity.lua | Ok | Ok
 curse_filter.lua | Ok | Ok
 death_spree.lua | Ok | Ok
-disable_vote.lua | |
+disable_vote.lua | Ok | Ok
 disarm.lua | Ok | Ok
 display_killer_hp.lua | Ok | Ok
 dynamite_timer.lua | |
