@@ -1,4 +1,4 @@
-Progression : 86 / 110
+Progression : 87 / 110
 
 In umod directory :
 
@@ -138,4 +138,4 @@ selfkill/disabled.lua | Ok | Ok
 selfkill/in_fight.lua | Ok | Ok
 selfkill/limit.lua | Ok | Ok
 teamkill_restriction.lua | Ok | Ok
-uneven_team.lua | |
+uneven_team.lua | Ok | Ok
