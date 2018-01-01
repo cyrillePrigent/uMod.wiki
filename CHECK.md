@@ -1,4 +1,4 @@
-Progression : 82 / 110
+Progression : 85 / 110
 
 In umod directory :
 
@@ -134,8 +134,8 @@ mute.lua | Ok | Ok
 name_stealing_protection.lua | Ok | Ok
 own.lua | Ok | Ok
 revive_spree.lua | |
-selfkill/disabled.lua | |
-selfkill/in_fight.lua | |
-selfkill/limit.lua | |
+selfkill/disabled.lua | Ok | Ok
+selfkill/in_fight.lua | Ok | Ok
+selfkill/limit.lua | Ok | Ok
 teamkill_restriction.lua | Ok | Ok
 uneven_team.lua | |
