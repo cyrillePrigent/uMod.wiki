@@ -1,4 +1,4 @@
-Progression : 85 / 110
+Progression : 86 / 110
 
 In umod directory :
 
@@ -113,7 +113,7 @@ auto_panzer_disable.lua | |
 birthday.lua | Ok | Ok
 commands.lua | |
 crazygravity.lua | Ok | Ok
-curse_filter.lua | |
+curse_filter.lua | Ok | Ok
 death_spree.lua | Ok | Ok
 disable_vote.lua | |
 disarm.lua | Ok | Ok
