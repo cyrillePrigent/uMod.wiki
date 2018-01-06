@@ -1,4 +1,4 @@
-Progression : 96 / 112
+Progression : 96 / 111
 
 In umod directory :
 
@@ -123,7 +123,6 @@ end_round_shuffle.lua | Ok | Ok
 first_blood.lua | Ok | Ok
 flak_monkey.lua | |
 game_mode.lua | Ok | Ok
-gib_protector.lua | |
 killing_spree.lua | Ok | Ok
 know_guids.lua | Ok | Ok
 landmines_limit.lua | |
