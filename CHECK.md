@@ -1,4 +1,4 @@
-Progression : 88 / 110
+Progression : 96 / 112
 
 In umod directory :
 
@@ -30,7 +30,7 @@ panzerwar.lua | Ok | Ok
 readconfig.lua | Ok | Ok
 rearm.lua | Ok | Ok
 removebirthday.lua | Ok | Ok
-revive_sprees_record.lua | |
+revive_sprees_record.lua | Ok | Ok
 setbirthday.lua | Ok | Ok
 setlevel.lua | Ok | Ok
 slap.lua | Ok | Ok
@@ -70,8 +70,8 @@ putaxis.lua | Ok | Ok
 putspec.lua | Ok | Ok
 removereferee.lua | Ok | Ok
 removeshoutcaster.lua | Ok | Ok
-revive_sprees_record.lua | |
-revive_sprees_stats.lua | |
+revive_sprees_record.lua | Ok | Ok
+revive_sprees_stats.lua | Ok | Ok
 speed.lua | Ok | Ok
 spree_record.lua | Ok | Ok
 spree.lua | Ok | Ok
@@ -90,8 +90,8 @@ playsound.lua | |
 playsound_env.lua | |
 private_message.lua | Ok | Ok
 private_message_admin.lua | Ok | Ok
-revive_sprees_all.lua | |
-revive_sprees.lua | |
+revive_sprees_all.lua | Ok | Ok
+revive_sprees.lua | Ok | Ok
 showadmins.lua | Ok | Ok
 
 In umod/mods directory :
@@ -133,7 +133,9 @@ multikill.lua | Ok | Ok
 mute.lua | Ok | Ok
 name_stealing_protection.lua | Ok | Ok
 own.lua | Ok | Ok
-revive_spree.lua | |
+revive/core.lua | Ok | Ok
+revive/multi.lua | Ok | Ok
+revive/spree.lua | Ok | Ok
 selfkill/disabled.lua | Ok | Ok
 selfkill/in_fight.lua | Ok | Ok
 selfkill/limit.lua | Ok | Ok
