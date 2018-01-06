@@ -50,8 +50,6 @@ List of modules :
 
 * [Game mode](https://github.com/cyrillePrigent/uMod/wiki/Game-mode)
 
-* [Gib protector](https://github.com/cyrillePrigent/uMod/wiki/Gib-protector)
-
 * [Killing spree](https://github.com/cyrillePrigent/uMod/wiki/Killing-spree)
 
 * [Know guids](https://github.com/cyrillePrigent/uMod/wiki/Know-guids)
