@@ -64,6 +64,8 @@ List of modules :
 
 * [Multikill](https://github.com/cyrillePrigent/uMod/wiki/Multikill)
 
+* [Multi revive](https://github.com/cyrillePrigent/uMod/wiki/Multi revive)
+
 * [Mute](https://github.com/cyrillePrigent/uMod/wiki/Mute)
 
 * [Name stealing protection](https://github.com/cyrillePrigent/uMod/wiki/Name-stealing-protection)
@@ -73,6 +75,8 @@ List of modules :
 * [Playsound](https://github.com/cyrillePrigent/uMod/wiki/Playsound)
 
 * [Private message admin](https://github.com/cyrillePrigent/uMod/wiki/Private-message-admin)
+
+* [Revive](https://github.com/cyrillePrigent/uMod/wiki/Revive)
 
 * [Revive spree](https://github.com/cyrillePrigent/uMod/wiki/Revive-spree)
 
