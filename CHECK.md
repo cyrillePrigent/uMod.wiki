@@ -1,4 +1,4 @@
-Progression : 96 / 111
+Progression : 99 / 111
 
 In umod directory :
 
@@ -20,7 +20,7 @@ frenzy.lua | Ok | Ok
 gib.lua | Ok | Ok
 goto.lua | Ok | Ok
 grenadewar.lua | Ok | Ok
-iwant.lua | Ok | Ok
+want.lua | Ok | Ok
 knifewar.lua | Ok | Ok
 lugerwar.lua | Ok | Ok
 own.lua | Ok | Ok
@@ -111,14 +111,14 @@ advanced_spawn.lua | Ok | Ok
 anti_unmute.lua | Ok | Ok
 auto_panzer_disable.lua | |
 birthday.lua | Ok | Ok
-commands.lua | |
+commands.lua | Ok | Ok
 crazygravity.lua | Ok | Ok
 curse_filter.lua | Ok | Ok
 death_spree.lua | Ok | Ok
 disable_vote.lua | Ok | Ok
 disarm.lua | Ok | Ok
 display_killer_hp.lua | Ok | Ok
-dynamite_timer.lua | |
+dynamite_timer.lua | Ok | Ok
 end_round_shuffle.lua | Ok | Ok
 first_blood.lua | Ok | Ok
 flak_monkey.lua | |
@@ -127,7 +127,7 @@ killing_spree.lua | Ok | Ok
 know_guids.lua | Ok | Ok
 landmines_limit.lua | |
 last_blood.lua | Ok | Ok
-log.lua | |
+log.lua | Ok | Ok
 multikill.lua | Ok | Ok
 mute.lua | Ok | Ok
 name_stealing_protection.lua | Ok | Ok
