@@ -1,3 +1,7 @@
+[Position of module Message](https://github.com/cyrillePrigent/uMod/wiki/Position-of-module-Message)
+
+***
+
 [List of cvar modules alias](https://github.com/cyrillePrigent/uMod/wiki/List-of-cvar-modules-alias)
 
 ***
