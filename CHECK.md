@@ -98,7 +98,7 @@ In umod/mods directory :
 
 File | Cleaned up | Checked
 ---- | ---------- | -------
-etpro.lua | |
+etpro.lua | Ok | Ok
 
 In umod/modules directory :
 
