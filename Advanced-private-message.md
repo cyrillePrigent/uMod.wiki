@@ -8,7 +8,7 @@ Separate sound for private messages (etpro 3.2.6 required).
 
 Can now send Pm's to all admins at or above level 2.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable advanced private message
 
