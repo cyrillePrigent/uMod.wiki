@@ -8,7 +8,7 @@ Work only in players console :
 
 **/dspree [0-1]** : Enable / disable death spree messages and sound.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable death spree module.
 
@@ -97,3 +97,7 @@ Number of death spree is infinite.
 Set a new u_ds_amountX, u_ds_messageX and u_ds_soundX to add new death spree.
 
 X must be a integer, number list must be incremental.
+
+# Client configuration
+
+``setu u_dspree 1`` : Enable (1) / disable (0) death spree messages and sound.
