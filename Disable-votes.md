@@ -2,7 +2,7 @@
 
 Vote disable was taken directly from ETAdmin mod and is slightly enhanced such that it will detect changes to the timelimit.
 
-# Configuration
+# Server configuration
 
 ### Disables votes after a specified length of time.
 
