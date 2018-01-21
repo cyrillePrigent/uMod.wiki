@@ -14,7 +14,7 @@ Removes all ammo from weaponbanks, players left with knife and syringe/pliers on
 
 **!disarm_reset** : Rearm all player disarmed.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable disarm module.
 
