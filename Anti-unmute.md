@@ -2,7 +2,7 @@
 
 When a player is muted he may not be unmuted via vote.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable anti unmute module.
 
