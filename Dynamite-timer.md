@@ -2,6 +2,12 @@
 
 Display remaining time before dynamite explode.
 
+# Additional command
+
+Work only in players console :
+
+**/dynatimer [0-1]** : Enable / disable dynamite timer messages.
+
 # Configuration
 
 ### Enable / disable dynamite timer module.
