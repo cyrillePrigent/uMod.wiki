@@ -34,6 +34,8 @@ List of modules :
 
 * [Cursefilter](https://github.com/cyrillePrigent/uMod/wiki/Cursefilter)
 
+* [Date format](https://github.com/cyrillePrigent/uMod/wiki/Date-format)
+
 * [Death spree](https://github.com/cyrillePrigent/uMod/wiki/Death-spree)
 
 * [Disable votes](https://github.com/cyrillePrigent/uMod/wiki/Disable-votes)
