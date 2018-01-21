@@ -4,7 +4,7 @@ Slightly enhanced private messaging.
 
 Can use partial name (3+ characters required) or slot number.
 
-Seperate sound for private messages (etpro 3.2.6 required).
+Separate sound for private messages (etpro 3.2.6 required).
 
 Can now send Pm's to all admins at or above level 2.
 
