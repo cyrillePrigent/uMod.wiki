@@ -2,6 +2,12 @@
 
 Notify player when a player have amount of deaths.
 
+# Additional command
+
+Work only in players console :
+
+**/dspree [0-1]** : Enable / disable death spree messages and sound.
+
 # Configuration
 
 ### Enable / disable death spree module.
@@ -77,6 +83,8 @@ Valid values | Default value
 
 
 ### Sound location of death spree sound.
+
+**NOTE** : Death spree sound are optional.
 
 ``set u_ds_sound1 "sound/misc/humiliation.wav"``
 
