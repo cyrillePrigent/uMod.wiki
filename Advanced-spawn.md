@@ -2,7 +2,7 @@
 
 Gives a freshly spawned player infinite spawn shield until they move or shoot.
 
-# Configuration
+# Server configuration
 
 **SERVER CVAR REQUIRED** : g_inactivity must be above 0 or this feature will not work!
 
