@@ -58,4 +58,4 @@ See https://github.com/cyrillePrigent/uMod/wiki/Position-of-module-Message for v
 
 # Client configuration
 
-``setu u_dynatimer 0`` : Enable (1) / disable (0) dynamite timer messages.
+``setu u_dynatimer 1`` : Enable (1) / disable (0) dynamite timer messages.
