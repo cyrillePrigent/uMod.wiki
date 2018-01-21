@@ -12,6 +12,18 @@ Administrator management.
 
 **NOTE** : If you use level = 0, you remove administrator rights.
 
+# Configuration
+
+**NOTE** : Please change the default value of this two cvar or you can't use admins module !!!
+
+### Set cvar name used by client `setu` command.
+
+``set u_password_client_cvar "my_server_password"``
+
+### Set the admin password used by client `setu` command with u_password_client_cvar value.
+
+``set u_admin_password "my_admin_password"``
+
 # Add first administrator
 
 1. You can use server console with **!setlevel** command.
