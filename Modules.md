@@ -28,8 +28,6 @@ List of modules :
 
 * [Birthday](https://github.com/cyrillePrigent/uMod/wiki/Birthday)
 
-* [Colorization](https://github.com/cyrillePrigent/uMod/wiki/Colorization)
-
 * [Commands](https://github.com/cyrillePrigent/uMod/wiki/Commands)
 
 * [Crazy gravity](https://github.com/cyrillePrigent/uMod/wiki/Crazy-gravity)
