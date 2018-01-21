@@ -8,7 +8,7 @@ If enabled, the crazy gravity is automatically disabled at map end.
 
 **!crazygravity [0-1]** : Enable (1) / disable (0) crazy gravity.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable crazy gravity module.
 
