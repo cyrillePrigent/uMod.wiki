@@ -39,3 +39,7 @@ Valid values | Default value
 ### File location of sound from the Advanced adrenaline feature :
 
 ``set u_aa_sound "sound/misc/regen.wav"``
+
+# Client configuration
+
+``setu u_advadre 1`` : Enable (1) / disable (0) Advanced adrenaline messages and sound.
