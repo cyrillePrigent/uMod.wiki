@@ -91,3 +91,9 @@ Valid values | Default value
 ``set u_ds_sound2 "sound/misc/humiliation.wav"``
 
 ``set u_ds_sound3 "sound/misc/humiliation.wav"``
+
+Number of death spree is infinite.
+
+Set a new u_ds_amountX, u_ds_messageX and u_ds_soundX to add new death spree.
+
+X must be a integer, number list must be incremental.
