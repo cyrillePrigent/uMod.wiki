@@ -4,6 +4,22 @@ Administrator management.
 
 # Additional command
 
+Work only in players console :
+
+**/admins** : Display all current admins.
+
+Work only in server console :
+
+**/showadmins** : Display all current admins.
+
+Work in players console and server console :
+
+**/ma [message]**
+
+**/pma [message]**
+
+**/msga [message]** : Send a private message to admins.
+
 **!setlevel [partname/id#] [level]** : Set a admin level to player.
 
 * [partname/id#] => Partial name (3+ characters required) or slot number.
