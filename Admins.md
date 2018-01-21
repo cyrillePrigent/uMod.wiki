@@ -8,9 +8,11 @@ Work only in players console :
 
 **/admins** : Display all current admins.
 
+
 Work only in server console :
 
 **/showadmins** : Display all current admins.
+
 
 Work in players console and server console :
 
