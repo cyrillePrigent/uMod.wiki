@@ -8,7 +8,7 @@ Work only in players console :
 
 **/advadre [0-1]** : Enable / disable Advanced adrenaline messages and sound.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable Advanced adrenaline module :
 
