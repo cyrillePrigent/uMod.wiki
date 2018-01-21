@@ -6,7 +6,7 @@ When you are killed this feature will display a message telling you your killer'
 
 Work only in players console :
 
-**/killerhp [0-1]** : Enable / disable killer HP messages and sound.
+**/killerhp [0-1]** : Enable / disable killer HP messages.
 
 # Configuration
 
