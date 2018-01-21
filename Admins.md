@@ -22,7 +22,7 @@ Work in players console and server console :
 
 **NOTE** : If you use level = 0, you remove administrator rights.
 
-# Configuration
+# Server configuration
 
 **NOTE** : Please change the default value of this two cvar or you can't use admins module !!!
 
