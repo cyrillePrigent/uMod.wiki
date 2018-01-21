@@ -34,6 +34,14 @@ Work in players console and server console :
 
 ``set u_admin_password "my_admin_password"``
 
+# Client configuration
+
+Admins must define admin password in his config file.
+
+Exemple : 
+
+``setu my_server_password "my_admin_password"``
+
 # Add first administrator
 
 1. You can use server console with **!setlevel** command.
