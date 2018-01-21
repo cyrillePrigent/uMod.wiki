@@ -14,7 +14,7 @@ Birthday announcements.
 
 * [name] => Player name
 
-# Configuration
+# Server configuration
 
 ### Enable / disable birthday module.
 
