@@ -8,7 +8,7 @@ Work only in players console :
 
 **/dynatimer [0-1]** : Enable / disable dynamite timer messages.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable dynamite timer module.
 
@@ -52,6 +52,10 @@ Valid values | Default value
 
 ### Where to put the dynamite timer msgs, see comment below.
 
-See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations
+See https://github.com/cyrillePrigent/uMod/wiki/Position-of-module-Message for valid locations.
 
-``set u_dt_msg_position "b 8"``
+``set u_dt_msg_position "chat"``
+
+# Client configuration
+
+``setu u_dynatimer 0`` : Enable (1) / disable (0) dynamite timer messages.
