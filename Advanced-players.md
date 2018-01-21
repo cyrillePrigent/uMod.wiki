@@ -2,7 +2,7 @@
 
 Disables timenudge and maxpackets from the players list.
 
-# Configuration
+# Server configuration
 
 ### Enable advanced players
 
