@@ -37,9 +37,9 @@ Valid values | Default value
 
 ### Where to put the death sprees msgs, see comment below.
 
-See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations.
+See https://github.com/cyrillePrigent/uMod/wiki/Position-of-module-Message for valid locations.
 
-``set u_ds_msg_position "b 8"``
+``set u_ds_msg_position "chat"``
 
 
 ### Custom death spree messages.
