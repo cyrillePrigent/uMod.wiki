@@ -8,7 +8,7 @@ Work only in players console :
 
 **/killerhp [0-1]** : Enable / disable killer HP messages.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable display killer HP module.
 
@@ -33,3 +33,7 @@ Valid values | Default value
 See https://github.com/cyrillePrigent/uMod/wiki/Position-of-module-Message for valid locations.
 
 ``set u_dt_msg_position "chat"``
+
+# Client configuration
+
+``setu u_killerhp 1`` : Enable (1) / disable (0) killer HP messages.
