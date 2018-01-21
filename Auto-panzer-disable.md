@@ -2,7 +2,7 @@
 
 Enable / disable panzer with a active player limit.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable auto panzer disable module.
 
