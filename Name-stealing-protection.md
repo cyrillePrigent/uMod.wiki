@@ -5,7 +5,7 @@ Also detects the bug with the space in front of the name with pb does not detect
 
 **RECOMMENDATION** : Activate this feature for more security of the admin functions!
 
-# Configuration
+# Server configuration
 
 ### Enable / disable name stealing protection module.
 
