@@ -76,8 +76,6 @@ List of modules :
 
 * [Playsound](https://github.com/cyrillePrigent/uMod/wiki/Playsound)
 
-* [Private message admin](https://github.com/cyrillePrigent/uMod/wiki/Private-message-admin)
-
 * [Revive](https://github.com/cyrillePrigent/uMod/wiki/Revive)
 
 * [Revive spree](https://github.com/cyrillePrigent/uMod/wiki/Revive-spree)
