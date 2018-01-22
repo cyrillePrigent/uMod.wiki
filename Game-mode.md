@@ -28,7 +28,7 @@ For all available weapons, ammo are illimited.
 **!knifewar [0-1]** : Enable (1) / disable (0) knife war.
 
 
-# Configuration
+# Server configuration
 
 ### Enable / disable game mode module.
 
