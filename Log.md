@@ -12,9 +12,7 @@ Valid values | Default value
 
 ``set u_log_chat "0"``
 
-
-
-Logs most* private messages into "chat_log.log".
+### Logs most* private messages into "chat_log.log".
 
 **WARNING** : RESPECT PRIVACY OF PLAYERS!!!
 
