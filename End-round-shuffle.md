@@ -2,7 +2,7 @@
 
 At the end of each round teams are shuffled automatically.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable end round shuffle module.
 
