@@ -10,7 +10,13 @@ Awards for building up chains of kills in quick succession (time in between kill
 * 7 kills : Ludicouskill
 * 8 kills : Holyshit
 
-# Configuration
+# Additional command
+
+Work only in players console :
+
+**/mkill [0-1]** : Enable / disable multikill messages and sound.
+
+# Server configuration
 
 ### Enables / disable multikill.
 
@@ -36,9 +42,9 @@ Valid values | Default value
 
 ### Where to put the multikill msgs, see comment below.
 
-See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations.
+See https://github.com/cyrillePrigent/uMod/wiki/Position-of-module-Message for valid locations.
 
-``set u_mk_msg_position "b 8"``
+``set u_mk_msg_position "chat"``
 
 
 ### Time in seconds between multikill (in seconds).
@@ -93,6 +99,8 @@ Valid values | Default value
 
 ### Sound location of multikill sound.
 
+**NOTE** : Multikill sound are optional.
+
 ``set u_mk_sound1 "sound/misc/doublekill.wav"``
 
 ``set u_mk_sound2 "sound/misc/multikill.wav"``
@@ -106,3 +114,13 @@ Valid values | Default value
 ``set u_mk_sound6 "sound/misc/ludicrouskill.wav"``
 
 ``set u_mk_sound7 "sound/misc/holyshit.wav"``
+
+Number of multikill is infinite.
+
+Set a new u_mk_messageX and u_mk_soundX to add new multikill.
+
+X must be a integer, number list must be incremental.
+
+# Client configuration
+
+``setu u_mkill 1`` : Enable (1) / disable (0) multikill messages and sound.
