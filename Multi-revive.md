@@ -16,12 +16,13 @@ Valid values | Default value
 
 ``set u_multi_revive "0"``
 
-// If 1: a revive of a tk'd team mate does not add a revive, but just
-//       sets the time of the last revive. With this you can tk one,
-//       revive someone else, then the tk'd and another one with
-//       max 3 secs between each revive instead of max 3 seconds
-//       between two not tk'd players.
-// If 0: time between reviving two not tk'd players is used.
+### Allow teamkill to revive
+
+If 1: a revive of a tk'd team mate does not add a revive, but just sets the time of the last revive.
+
+With this you can tk one, revive someone else, then the tk'd and another one with max 3 secs between each revive instead of max 3 seconds between two not tk'd players.
+
+If 0: time between reviving two not tk'd players is used.
 
 Valid values | Default value     
 ------------ | -------------
@@ -29,11 +30,13 @@ Valid values | Default value
 
 ``set u_mr_allow_tk_revive "1"``
 
-// yes, very unlikely, but you can revive, die, get revived and do
-// another revive within 3 seconds....
-// hmm... probably it's worth a possible multi/monster revive if
-// you manage to do that, so let the admin decide if it's honoured
-// set to 1 to stop multi revives if medic dies.
+### Allow multi revive without death
+
+yes, very unlikely, but you can revive, die, get revived and do another revive within 3 seconds....
+
+hmm... probably it's worth a possible multi/monster revive if you manage to do that, so let the admin decide if it's honoured.
+
+Set to 1 to stop multi revives if medic dies.
 
 Valid values | Default value     
 ------------ | -------------
