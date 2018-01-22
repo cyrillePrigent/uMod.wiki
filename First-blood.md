@@ -2,7 +2,13 @@
 
 Notify to players when the first player is killed.
 
-# Configuration
+# Additional command
+
+Work only in players console :
+
+**/fblood [0-1]** : Enable / disable first blood message and sound.
+
+# Server configuration
 
 ### Enables / disable first blood module.
 
@@ -28,7 +34,7 @@ Valid values | Default value
 
 ### Where to put the first blood msgs, see comment below.
 
-See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations.
+See https://github.com/cyrillePrigent/uMod/wiki/Position-of-module-Message for valid locations
 
 ``set u_fb_msg_position "cp"``
 
@@ -64,3 +70,7 @@ Valid values | Default value
 ### Sound location of first blood sound.
 
 ``set u_fb_sound "sound/misc/firstblood.wav"``
+
+# Client configuration
+
+``setu u_fblood 1`` : Enable (1) / disable (0) first blood message and sound.
