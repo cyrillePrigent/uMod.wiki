@@ -2,7 +2,7 @@
 
 Set the number of mines according to number of players.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable landmines limit module.
 
@@ -15,6 +15,6 @@ Valid values | Default value
 
 ### Where to put the landmines limit msgs, see comment below.
 
-See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations.
+See https://github.com/cyrillePrigent/uMod/wiki/Position-of-module-Message for valid locations.
 
-``set u_landmines_limit_msg_position "b 8"``
+``set u_landmines_limit_msg_position "chat"``
