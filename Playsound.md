@@ -8,7 +8,7 @@ Play a global / local sound (wav file).
 
 **/playsound_env [playerslot] [path_to_sound.wav]** : Plays a sound that you can hear in the proximity of the player with slot -playerslot-.
 
-# Configuration
+# Server configuration
 
 ### Enabled playsound module
 
