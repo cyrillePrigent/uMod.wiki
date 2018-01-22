@@ -14,7 +14,7 @@ Player dies whenever they kill someone.
 
 **!own_reset** : Reset all players ownage.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable own module.
 
