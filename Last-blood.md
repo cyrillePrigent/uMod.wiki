@@ -2,7 +2,7 @@
 
 Displays a global message in chat displaying who got the last kill of the match.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable last blood module.
 
