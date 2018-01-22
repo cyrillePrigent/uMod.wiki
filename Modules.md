@@ -66,7 +66,7 @@ List of modules :
 
 * [Multikill](https://github.com/cyrillePrigent/uMod/wiki/Multikill)
 
-* [Multi revive](https://github.com/cyrillePrigent/uMod/wiki/Multi revive)
+* [Multi revive](https://github.com/cyrillePrigent/uMod/wiki/Multi-revive)
 
 * [Mute](https://github.com/cyrillePrigent/uMod/wiki/Mute)
 
