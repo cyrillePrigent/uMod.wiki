@@ -2,7 +2,7 @@
 
 Mute management.
 
-# additional command
+# Additional command
 
 **!mute [partname/id#]** : Mute a player. 
 
@@ -16,7 +16,7 @@ Mute management.
 
 * [partname/id#] => Partial name (3+ characters required) or slot number.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable mute module.
 
