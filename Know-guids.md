@@ -5,7 +5,7 @@ If the pbguid is present on the list the client is allowed to play immediately.
 If the pbguid is not present then the client is forced to wait in spectator mode for the designated time, and their pbguid is added to the list.
 In addition, this script performs a basic length and hex char test on the pbguid that will immediately kick obviously spoofed examples.
 
-# Configuration
+# Server configuration
 
 ### Enable / Disable know guids module.
 
