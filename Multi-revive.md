@@ -1,3 +1,13 @@
+# Description
+
+# Additional command
+
+Work only in players console :
+
+**/mkill [0-1]** : Enable / disable multikill messages and sound.
+
+# Server configuration
+
 // Enable / disable multi & monster revive.
 // Valid values are 1 or 0
 // Default value = 0
@@ -68,3 +78,7 @@ set u_mr_monster_revive_sound "sound/misc/monsterrevive.wav"
 // Valid values are 1 or 0
 // Default value = 1
 set u_mr_msg_default "1"
+
+# Client configuration
+
+``setu u_mkill 1`` : Enable (1) / disable (0) multikill messages and sound.
