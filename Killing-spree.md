@@ -2,7 +2,13 @@
 
 Notify player when a player have amount of kills.
 
-# Configuration
+# Additional command
+
+Work only in players console :
+
+**/kspree [0-1]** : Enable / disable killing spree messages and sound.
+
+# Server configuration
 
 ### Enable / disable killing sprees.
 
@@ -43,9 +49,9 @@ Valid values | Default value
 
 ### Where to put the killing spree msgs, see comment below.
 
-See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations.
+See https://github.com/cyrillePrigent/uMod/wiki/Position-of-module-Message for valid locations.
 
-``set u_ks_msg_position "b 8"``
+``set u_ks_msg_position "chat"``
 
 
 ### Custom killing spree messages.
@@ -55,7 +61,7 @@ Alias | Description
 #killer# | killer's name
 #kills# | number of kills
 
-``set u_ks_message1 "^7#killer# ^1is on a killingspree! ^2(^1#kills#^2)"``
+``set u_ks_message1 "^7#killer# ^1is on a killing spree! ^2(^1#kills#^2)"``
 
 ``set u_ks_message2 "^7#killer# ^1is on a rampage! ^2(^1#kills#^2)"``
 
@@ -76,22 +82,20 @@ Alias | Description
 #kills# | number of kills
 #victim# | victim's name
 
-Death by player.
+Death by enemy.
 
-``set u_ks_end_message1 "^7#killer# ^1ended ^7#victim#^1's Killingspree! ^2(^7#kills#^2)"``
+``set u_ks_end_message1 "^7#killer# ^1ended ^7#victim#^1's Killing spree! ^2(^7#kills#^2)"``
 
 Death by self kill.
 
-``set u_ks_end_message2 "^7#killer# ^1ended ^1his own Killingspree by killing himself! ^2(^7#kills#^2)"``
+``set u_ks_end_message2 "^7#killer# ^1ended ^1his own Killing spree by killing himself! ^2(^7#kills#^2)"``
 
 Death by world.
 
-``set u_ks_end_message3 "^7The world ^1ended ^7#victim#^1's Killingspree! ^2(^7#kills#^2)"``
+``set u_ks_end_message3 "^7The world ^1ended ^7#victim#^1's Killing spree! ^2(^7#kills#^2)"``
 
 // Teamkill.
-``set u_end_message4 "^7#killer# ^1ended ^1his own Killingspree! ^2(^7#kills#^2)"``
-
-``//set u_ks_end_message4 "^7#killer# ^1mate ended ^7#victim#^1's Killingspree! ^2(^7#kills#^2)"``
+``set u_end_message4 "^7#killer# ^1ended ^1his own Killing spree! ^2(^7#kills#^2)"``
 
 
 ### Enable / disable killing spree sounds.
@@ -116,6 +120,8 @@ Valid values | Default value
 
 ### Sound location of killing spree sound.
 
+**NOTE** : Killing spree sound are optional.
+
 ``set u_ks_sound1 "sound/misc/killingspree.wav"``
 
 ``set u_ks_sound2 "sound/misc/rampage.wav"``
@@ -127,3 +133,13 @@ Valid values | Default value
 ``set u_ks_sound5 "sound/misc/godlike.wav"``
 
 ``set u_ks_sound6 "sound/misc/wickedsick.wav"``
+
+Number of killing spree is infinite.
+
+Set a new u_ks_amountX, u_ks_messageX and u_ks_soundX to add new killing spree.
+
+X must be a integer, number list must be incremental.
+
+# Client configuration
+
+``setu u_kspree 1`` : Enable (1) / disable (0) killing spree messages and sound.
