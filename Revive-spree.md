@@ -1,6 +1,14 @@
 # Description
 
-# Configuration
+Notify player when a player have amount of revive.
+
+# Additional command
+
+Work only in players console :
+
+**/rsprees [0-1]** : Enable / disable revive spree messages.
+
+# Server configuration
 
 ### Enable / disable revive spree module.
 
@@ -104,3 +112,7 @@ Set to 1 to keep the last known nick a guid has, ... instead of the one seen the
 Delay before records expiration (in days).
 
 ``set u_records_expire "90"``
+
+# Client configuration
+
+``setu u_rspree 1`` : Enable (1) / disable (0) revive spree message.
