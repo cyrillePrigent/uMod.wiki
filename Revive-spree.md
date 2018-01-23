@@ -101,6 +101,6 @@ Set to 1 to keep the last known nick a guid has, ... instead of the one seen the
 
 ### TO PUT IN PLAYER STATS MODULE
 
-In days
+Delay before records expiration (in days).
 
 ``set u_records_expire "90"``
