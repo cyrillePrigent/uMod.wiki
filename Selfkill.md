@@ -2,7 +2,7 @@
 
 Selfkill management.
 
-# Configuration
+# Server configuration
 
 ### Mode at witch the specified self kills restriction will be selected.
 
@@ -25,7 +25,7 @@ Valid values | Default value
 Value | Description
 ----- | -----------
 0 | disabled.
-> 0 | amount of selfkills / map
+superior to 0 | amount of selfkills / map
 
 | Default value     
 | -------------
@@ -77,6 +77,6 @@ Valid values | Default value
 
 ### Where to put the self kill msgs, see comment below
 
-See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations
+See https://github.com/cyrillePrigent/uMod/wiki/Position-of-module-Message for valid locations.
 
-``set u_selfkill_msg_position "b 8"``
+``set u_selfkill_msg_position "chat"``
