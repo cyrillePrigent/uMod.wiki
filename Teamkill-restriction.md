@@ -13,7 +13,7 @@ Action | Point
 
 Offenders will be warned prior to being kicked via message.
 
-# Configuration
+# Server configuration
 
 ### Enable / disable teamkill restriction.
 
