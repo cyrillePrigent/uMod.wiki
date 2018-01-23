@@ -2,7 +2,7 @@
 
 Display a message if uneven teams are detected. After 3 messages, a command (if defined) is executed or display a 4th message.
 
-# Configuration
+# Server configuration
 
 ### Enabled / disabled uneven team module.
 
@@ -32,7 +32,7 @@ This is the second warning. It will be displayed 30 seconds, after the first war
 
 This is the third warning and gets displayed right after the escalation command (if there is a escalation command set).
 
-``set u_ut_message3 "^1 Teams look pretty uneven... ^1Please ^1even ^1up ^1teams!"``
+``set u_ut_message3 "^1Teams look pretty uneven... ^1Please ^1even ^1up ^1teams!"``
 
 
 This is the last messages, that will be repeated every 30 seconds, if teams won't be even.
@@ -51,6 +51,6 @@ This is the last messages, that will be repeated every 30 seconds, if teams won'
 
 ### Where to put the uneven team msgs, see comment below.
 
-See http://wolfwiki.anime.net/index.php/SendServerCommand for valid locations.
+See https://github.com/cyrillePrigent/uMod/wiki/Position-of-module-Message for valid locations.
 
-``set u_ut_msg_position "b 32"``
+``set u_ut_msg_position "cp"``
