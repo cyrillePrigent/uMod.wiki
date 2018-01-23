@@ -82,8 +82,6 @@ List of modules :
 
 * [Selfkill](https://github.com/cyrillePrigent/uMod/wiki/Selfkill)
 
-* [Spree record](https://github.com/cyrillePrigent/uMod/wiki/Spree-record)
-
 * [Teamkill restriction](https://github.com/cyrillePrigent/uMod/wiki/Teamkill-restriction)
 
 * [Uneven team](https://github.com/cyrillePrigent/uMod/wiki/Uneven-team)
