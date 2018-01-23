@@ -75,7 +75,7 @@ Valid values | Default value
 ``set u_selfkill_punishment "0"``
 
 
-### Where to put the self kill msgs, see comment below
+### Where to put the self kill msgs, see comment below.
 
 See https://github.com/cyrillePrigent/uMod/wiki/Position-of-module-Message for valid locations.
 
